@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Das große Osnabrück-Quiz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ee,#141018);--ink:light-dark(#1d1524,#f0eaf5);--mute:light-dark(#615869,#b4abbd);--card:light-dark(#fff,#1f1826);--line:light-dark(#e3dde6,#342b3d);--plum:light-dark(#3a1a5c,#24123a);--plum2:light-dark(#4e2779,#33195a);--gold:#f2b705;--ok:light-dark(#127a46,#4ccf8a);--bad:light-dark(#b3261e,#ff7b72);--silver:#d9d5df}
+@supports not (color:light-dark(#000,#fff)){:root{--bg:#f5f2ee;--ink:#1d1524;--mute:#615869;--card:#fff;--line:#e3dde6;--plum:#3a1a5c;--plum2:#4e2779;--ok:#127a46;--bad:#b3261e}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Rubik,system-ui,sans-serif;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-height:44px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--plum);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding-top:28px;position:relative;z-index:1}
+.gift{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-weight:600;font-size:15px}
+.gift svg{width:20px;height:20px}
+.hero h1{font-size:clamp(36px,6.2vw,60px);font-weight:800;max-width:14ch}
+.hero p{color:#e4dcef;max-width:46ch;margin:6px 0 0;font-size:17px}
+.sky{display:block;width:100%;height:clamp(150px,26vw,300px);margin-top:-10px}
+.compact .sky{display:none}.compact .hero p,.compact .gift{display:none}
+.compact .hero h1{font-size:26px}.compact .hero .wrap{padding:14px 20px;grid-template-columns:1fr auto;align-items:center}
+.home-btn{display:none;color:#fff;border:2px solid #ffffff55;border-radius:999px;padding:0 18px;font-weight:600}
+.compact .home-btn{display:inline-block}
+</style>
+<header class="hero" id="hero">
+  <div class="wrap">
+    <div>
+      <span class="gift"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="9" width="18" height="12" rx="1"/><path d="M3 13h18M12 9v12M12 9c-2-4-7-4-6-1s6 1 6 1zm0 0c2-4 7-4 6-1s-6 1-6 1z"/></svg>Ein Geschenk für dich</span>
+      <h1>Das große Osnabrück-Quiz</h1>
+      <p>500 Fragen über die Friedensstadt: Geschichte, VfL, Katharinenviertel, Kultur, Stadtteile und bekannte Köpfe.</p>
+    </div>
+    <button class="home-btn" id="home">Zum Start</button>
+  </div>
+  <svg class="sky" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-label="Gezeichnete Osnabrücker Silhouette mit Dom, Rathaus, St. Katharinen und Heger Tor">
+    <g fill="#5d3a86">
+      <rect x="0" y="210" width="1200" height="90"/>
+      <path d="M40 210v-50h40v-20h30v20h40v50zM960 210v-60l30-25 30 25v60zM1080 210v-70h50v70z"/>
+    </g>
+    <g fill="#d9d5df">
+      <path d="M100 300V175h40v-55l20-22 20 22v55h20v-75l26-28 26 28v75h40v125z"/>
+      <path d="M300 300V160h18V98l16-40 16 40v62h16v40h70v100z"/>
+      <path d="M480 300V175l56-62 56 62v125z"/><path d="M490 175l46-50 46 50z" fill="#3a1a5c" opacity=".35"/>
+      <path d="M484 178v-14h8v14zM528 178v-14h8v14zM580 178v-14h8v14z"/>
+      <path d="M620 300V60l12-60 12 60v120h16v120z"/>
+      <path d="M700 300V190h44v-40h20l10-30 10 30h20v40h44v110z"/>
+      <path d="M840 300V182h120v118zM860 300v-46a40 40 0 0 1 80 0v46z" fill-rule="evenodd"/>
+    </g>
+    <path d="M860 300v-46a40 40 0 0 1 80 0v46z" fill="#5d3a86"/>
+    <g fill="#3a1a5c" opacity=".55"><rect x="320" y="200" width="10" height="22"/><rect x="345" y="200" width="10" height="22"/><rect x="510" y="220" width="10" height="24"/><rect x="550" y="220" width="10" height="24"/><rect x="628" y="140" width="8" height="20"/></g>
+    <g transform="translate(1090 70)" fill="none" stroke="#f2b705" stroke-width="7"><circle r="40"/><circle r="8" fill="#f2b705"/><path d="M0-40V40M-34.6-20L34.6 20M-34.6 20L34.6-20"/></g>
+    <g font-family="Inter,sans-serif" font-size="15" font-weight="600" fill="#3a1a5c">
+      <text x="112" y="292">Dom St. Peter</text><text x="488" y="292">Rathaus</text><text x="600" y="292">St. Katharinen</text><text x="866" y="204">Heger Tor</text>
+    </g>
+  </svg>
+</header>
+
+<style>
+main{padding-block:28px 56px}
+.sec{margin-bottom:36px}
+.sec h2{font-size:30px;margin-bottom:6px}
+.sec>p{color:var(--mute);margin:0 0 16px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.mode{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left;display:flex;flex-direction:column;gap:4px;transition:transform .15s}
+.mode:hover{transform:translateY(-2px)}
+.mode b{font-family:Rubik,sans-serif;font-size:22px}
+.mode span{color:var(--mute);font-size:15px}
+.mode.main{background:var(--gold);border-color:var(--gold);color:#1d1524}
+.mode.main span{color:#3d3200}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.cat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;text-align:left;display:grid;gap:8px}
+.cat .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.cat b{font-family:Rubik,sans-serif;font-size:20px}
+.cat small{color:var(--mute);font-size:14px;white-space:nowrap}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--plum2);border-radius:9px}
+:root[data-theme=dark] .bar i{background:var(--gold)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bar i{background:var(--gold)}}
+.total{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.total .big{font-family:Rubik,sans-serif;font-size:44px;font-weight:800}
+.total .bar{flex:1 1 200px;height:12px}
+.reset{color:var(--mute);text-decoration:underline;font-size:14px}
+.duo{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.duo input{font:inherit;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);flex:1 1 160px;min-height:44px}
+</style>
+<main id="start" class="wrap">
+  <section class="sec">
+    <div class="mp">
+      <div>
+        <h2>Mehrspieler mit QR-Code</h2>
+        <p>Ein Bildschirm zeigt die Fragen, alle anderen spielen mit dem eigenen Handy: QR-Code scannen, Namen eingeben, los. Wer schnell richtig antwortet, bekommt mehr Punkte. Am Ende gibt es die Punkteliste.</p>
+      </div>
+      <div class="set">
+        <label>Anzahl Fragen<select id="mpn"><option>10</option><option selected>15</option><option>20</option><option>30</option></select></label>
+        <label>Thema<select id="mpcat"></select></label>
+        <label>Zeit pro Frage<select id="mpt"><option value="15">15 Sekunden</option><option value="20" selected>20 Sekunden</option><option value="30">30 Sekunden</option></select></label>
+        <button class="gold" id="mphost">Spiel erstellen</button>
+      </div>
+    </div>
+  </section>
+  <section class="sec">
+    <h2>Wie willst du spielen?</h2>
+    <p>Jede Frage bringt je nach Schwierigkeit 1 bis 3 Punkte. Nach jeder Antwort gibt es die Erklärung dazu.</p>
+    <div class="modes">
+      <button class="mode main" data-mode="quick"><b>Schnellrunde</b><span>10 zufällige Fragen aus allen Themen</span></button>
+      <button class="mode" data-mode="big"><b>Große Runde</b><span>25 Fragen, quer durch Osnabrück</span></button>
+      <button class="mode" data-mode="hard"><b>Nur schwere Fragen</b><span>15 Fragen für echte Kenner</span></button>
+      <button class="mode" data-mode="marathon"><b>Marathon</b><span>Alle 500 – noch ungelöste kommen zuerst</span></button>
+    </div>
+  </section>
+  <section class="sec">
+    <h2>Zu zweit spielen</h2>
+    <p>Abwechselnd antworten, 20 Fragen. Wer holt mehr Punkte?</p>
+    <div class="duo">
+      <input id="p1" placeholder="Name Spieler 1" aria-label="Name Spieler 1" autocomplete="off">
+      <input id="p2" placeholder="Name Spieler 2" aria-label="Name Spieler 2" autocomplete="off">
+      <button class="mode main" data-mode="duo" style="flex:0 0 auto;padding:10px 22px"><b style="font-size:18px">Duell starten</b></button>
+    </div>
+  </section>
+  <section class="sec">
+    <h2>Nach Thema</h2>
+    <p>Eine Runde mit 10 Fragen aus einem Thema. Der Balken zeigt, wie viele du schon richtig hattest.</p>
+    <div class="cats" id="cats"></div>
+  </section>
+  <section class="sec">
+    <h2>Dein Fortschritt</h2>
+    <div class="total"><span class="big" id="solved">0</span><span>von <b id="all">500</b> Fragen schon richtig beantwortet</span><div class="bar"><i id="solvedbar" style="width:0"></i></div><button class="reset" id="reset">Fortschritt zurücksetzen</button></div>
+      </section>
+</main>
+
+<style>
+#game{padding-block:24px 56px;max-width:820px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;color:var(--mute);font-size:15px}
+.meta b{color:var(--ink)}
+.prog{height:10px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0 22px}
+.prog i{display:block;height:100%;background:var(--gold);transition:width .3s}
+.tag{display:inline-flex;gap:8px;align-items:center;background:var(--plum);color:#fff;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.stars{color:var(--gold);letter-spacing:2px}
+.turn{font-weight:700;color:var(--ink);font-size:17px}
+#q{font-size:clamp(24px,3.6vw,32px);font-weight:700;margin:14px 0 20px}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:12px 16px;font-size:17px;transition:border-color .15s,background .15s}
+.opt:hover:not(:disabled){border-color:var(--plum2)}
+.opt kbd{flex:none;width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:var(--bg);font:600 14px Inter,sans-serif;color:var(--mute)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--card))}
+.opt.wrong{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+.fb{margin-top:18px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.fb h3{font-size:22px;margin-bottom:6px}
+.fb.ok h3{color:var(--ok)}.fb.no h3{color:var(--bad)}
+.fb p{margin:0}
+.next{margin-top:16px;background:var(--plum);color:#fff;border-radius:999px;padding:0 26px;font-weight:600;font-size:17px}
+</style>
+<main id="game" class="wrap" hidden>
+  <div class="meta"><span id="count">Frage 1 von 10</span><span class="turn" id="turn"></span><span>Punkte: <b id="score">0</b> · Serie: <b id="streak">0</b></span></div>
+  <div class="prog"><i id="progbar" style="width:0"></i></div>
+  <span class="tag" id="tag"></span> <span class="stars" id="stars" aria-label="Schwierigkeit"></span>
+  <h2 id="q"></h2>
+  <div class="opts" id="opts"></div>
+  <div class="fb" id="fb" hidden><h3 id="fbh"></h3><p id="fbt"></p></div>
+  <button class="next" id="next" hidden>Weiter</button>
+</main>
+
+<style>
+#end{padding-block:28px 56px;max-width:820px}
+.res{background:var(--plum);color:#fff;border-radius:20px;padding:26px}
+.res .pct{font-family:Rubik,sans-serif;font-size:clamp(56px,10vw,88px);font-weight:800;color:var(--gold);line-height:1}
+.res h2{font-size:clamp(28px,4.4vw,40px);margin:8px 0 6px}
+.res p{color:#e4dcef;margin:0}
+.duores{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.duores div{background:#ffffff14;border-radius:14px;padding:14px}
+.duores b{display:block;font-family:Rubik,sans-serif;font-size:32px;color:var(--gold)}
+.again{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.again button{background:var(--gold);color:#1d1524;border-radius:999px;padding:0 22px;font-weight:600}
+.again button+button{background:var(--card);color:var(--ink);border:1px solid var(--line)}
+.review h3{font-size:22px;margin-bottom:10px}
+.rv{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.rv b{display:block;margin-bottom:4px}
+.rv .y{color:var(--bad)}.rv .r{color:var(--ok);font-weight:600}
+.rv small{color:var(--mute);display:block;margin-top:4px;font-size:14px}
+</style>
+<main id="end" class="wrap" hidden>
+  <div class="res"><div class="pct" id="pct"></div><h2 id="rank"></h2><p id="sum"></p><div class="duores" id="duores" hidden></div></div>
+  <div class="again"><button id="again">Nochmal spielen</button><button id="back">Zum Start</button></div>
+  <div class="review" id="review"></div>
+</main>
+
+
+<style>
+.mp{background:var(--plum);color:#fff;border-radius:20px;padding:22px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:center}
+@media(max-width:760px){.mp{grid-template-columns:minmax(0,1fr)}}
+.mp h2{font-size:clamp(28px,4vw,38px);margin-bottom:8px}
+.mp p{color:#e4dcef;margin:0 0 6px}
+.set{display:grid;gap:12px}
+.set label{display:grid;gap:4px;font-size:14px;color:#e4dcef}
+.set select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:0;padding:0 12px;background:#fff;color:#1d1524}
+.gold{background:var(--gold);color:#1d1524;border-radius:999px;padding:0 26px;font-weight:700;font-size:18px}
+.ghost{border:2px solid var(--line);border-radius:999px;padding:0 20px;font-weight:600}
+.screen{padding-block:24px 56px}
+.lobby{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:760px){.lobby{grid-template-columns:minmax(0,1fr)}}
+.qrbox{background:#fff;border-radius:20px;padding:20px;display:grid;justify-items:center;gap:10px;color:#1d1524;text-align:center}
+#qr{width:min(320px,70vw);aspect-ratio:1}
+#qr img,#qr canvas{width:100%!important;height:auto!important}
+.code{font:800 34px Rubik,sans-serif;letter-spacing:4px}
+.url{font-size:13px;color:#615869;word-break:break-all}
+.plist{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600}
+.chip.done{background:var(--gold);border-color:var(--gold);color:#1d1524}
+.chip.off{opacity:.45}
+.hq{font-size:clamp(28px,4.4vw,48px);font-weight:800;margin:14px 0 22px}
+.hopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:600px){.hopts{grid-template-columns:minmax(0,1fr)}}
+.hopt,.popt{border-radius:16px;padding:16px 18px;font-size:clamp(18px,2.2vw,24px);font-weight:600;color:#fff;display:flex;gap:12px;align-items:center;text-align:left;min-height:72px;transition:opacity .2s}
+.hopt i,.popt i{font-style:normal;flex:none;width:34px;height:34px;border-radius:50%;background:#ffffff33;display:grid;place-items:center;font-size:16px}
+.c0{background:#c0392b}.c1{background:#1f6fb2}.c2{background:#b8860b}.c3{background:#2e8b57}
+.dim{opacity:.25}
+.hopt.win,.popt.win{outline:4px solid var(--gold);outline-offset:3px}
+.timer{height:12px;background:var(--line);border-radius:9px;overflow:hidden;margin:10px 0}
+.timer i{display:block;height:100%;background:var(--gold);width:100%}
+.hbar{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;align-items:center;color:var(--mute)}
+.hbar b{color:var(--ink);font-size:20px}
+.expl{margin-top:18px;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:18px}
+.board{display:grid;gap:8px;margin-top:14px}
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px;font-size:18px}
+.row b{font-family:Rubik,sans-serif;font-size:22px}
+.row .pl{font:800 22px Rubik,sans-serif;color:var(--mute)}
+.row.me{border:3px solid var(--gold)}
+.row .plus{color:var(--ok);font-size:14px;font-weight:600;margin-left:8px}
+.podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:end;margin:18px 0}
+.podium div{background:var(--plum);color:#fff;border-radius:16px 16px 0 0;text-align:center;padding:14px 8px}
+.podium b{display:block;font:800 clamp(18px,2.6vw,26px) Rubik,sans-serif;overflow-wrap:anywhere}
+.podium span{color:var(--gold);font-weight:700}
+.podium .p1{min-height:200px;background:var(--plum2)}.podium .p2{min-height:150px}.podium .p3{min-height:115px}
+.podium em{font-style:normal;font:800 40px Rubik,sans-serif;color:var(--gold);display:block}
+.phone{max-width:520px}
+.phone h2{font-size:28px;margin-bottom:10px}
+.phone input{width:100%;font:inherit;font-size:18px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);min-height:52px;margin:8px 0 14px}
+.popts{display:grid;gap:10px;margin-top:14px}
+.big{font:800 clamp(40px,12vw,64px) Rubik,sans-serif;line-height:1}
+.ok{color:var(--ok)}.no{color:var(--bad)}
+.note{color:var(--mute);font-size:15px}
+.err{color:var(--bad);font-weight:600}
+</style>
+
+<main id="host" class="wrap screen" hidden>
+  <div id="hlobby">
+    <div class="lobby">
+      <div>
+        <h2 style="font-size:clamp(28px,4vw,40px)">Scannt den Code und gebt euren Namen ein</h2>
+        <p class="note" style="font-size:17px">Alle Handys brauchen Internet. Dieses Gerät ist der Spielleiter-Bildschirm: am besten auf einen Fernseher oder Laptop legen, den alle sehen.</p>
+        <h3 style="font-size:22px;margin-top:18px">Mitspieler: <span id="pcount">0</span></h3>
+        <div class="plist" id="plist"><span class="note">Noch niemand da …</span></div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px">
+          <button class="gold" id="hstart" disabled>Spiel starten</button>
+          <button class="ghost" id="hcancel">Abbrechen</button>
+        </div>
+        <p class="err" id="herr"></p>
+      </div>
+      <div class="qrbox">
+        <div id="qr"></div>
+        <div>Spielcode</div>
+        <div class="code" id="hcode">…</div>
+        <div class="url" id="hurl"></div>
+      </div>
+    </div>
+  </div>
+  <div id="hq" hidden>
+    <div class="hbar"><span id="hnum"></span><span>Antworten: <b id="hans">0</b> / <b id="htot">0</b></span><span>Zeit: <b id="hsec"></b></span></div>
+    <div class="timer"><i id="htimer"></i></div>
+    <span class="tag" id="htag"></span> <span class="stars" id="hstars"></span>
+    <h2 class="hq" id="hqtext"></h2>
+    <div class="hopts" id="hopts"></div>
+    <div class="plist" id="hwho"></div>
+    <div class="expl" id="hexpl" hidden></div>
+    <div id="hboardwrap" hidden><h3 style="font-size:24px;margin-top:20px">Zwischenstand</h3><div class="board" id="hboard"></div></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+      <button class="gold" id="hreveal">Auflösen</button>
+      <button class="gold" id="hnext" hidden>Nächste Frage</button>
+    </div>
+  </div>
+  <div id="hend" hidden>
+    <h2 style="font-size:clamp(32px,5vw,52px)">Die Punkteliste</h2>
+    <div class="podium" id="podium"></div>
+    <div class="board" id="hfinal"></div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+      <button class="gold" id="hagain">Neue Runde mit denselben Leuten</button>
+      <button class="ghost" id="hhome">Zum Start</button>
+    </div>
+  </div>
+</main>
+
+<main id="player" class="wrap screen phone" hidden>
+  <div id="pjoin">
+    <h2>Mitspielen beim Osnabrück-Quiz</h2>
+    <p class="note">Spielcode: <b id="pcode"></b></p>
+    <label for="pname"><b>Dein Name</b></label>
+    <input id="pname" maxlength="20" autocomplete="nickname" placeholder="z. B. Lena">
+    <button class="gold" id="pgo" style="width:100%">Beitreten</button>
+    <p class="err" id="perr"></p>
+  </div>
+  <div id="pwait" hidden>
+    <h2 id="pwaith">Du bist dabei!</h2>
+    <p id="pwaitt" class="note" style="font-size:17px">Warte, bis die Spielleitung startet. Die Fragen erscheinen hier und auf dem großen Bildschirm.</p>
+  </div>
+  <div id="pq" hidden>
+    <div class="hbar"><span id="pnum"></span><span>Punkte: <b id="pscore">0</b></span></div>
+    <div class="timer"><i id="ptimer"></i></div>
+    <h2 id="pqtext" style="font-size:22px;margin-top:10px"></h2>
+    <div class="popts" id="popts"></div>
+    <p class="note" id="psent" hidden>Antwort gespeichert – warte auf die Auflösung.</p>
+  </div>
+  <div id="pres" hidden>
+    <div class="big" id="presh"></div>
+    <p style="font-size:18px;margin:10px 0" id="prest"></p>
+    <p class="note" id="presx"></p>
+    <p style="font-size:20px">Platz <b id="prank"></b> · <b id="ptotal"></b> Punkte</p>
+  </div>
+  <div id="pend" hidden>
+    <h2>Endstand</h2>
+    <p style="font-size:20px" id="pendme"></p>
+    <div class="board" id="pboard"></div>
+  </div>
+</main>
+
+<script type="application/json" id="fragen">
+[
+{"id": "G001", "c": "G", "d": 1, "q": "Wer gründete um 780 das Bistum Osnabrück?", "a": ["Karl der Große", "Otto der Große", "Heinrich der Löwe", "Ludwig der Fromme"], "e": "Karl der Große gründete das Bistum im Zuge der Sachsenmission – es ist eines der ältesten in Norddeutschland."},
+{"id": "G002", "c": "G", "d": 2, "q": "Um welches Jahr wurde das Bistum Osnabrück gegründet?", "a": ["780", "980", "1180", "1380"], "e": "Um 780 – damit beginnt die Geschichte Osnabrücks als Bischofssitz."},
+{"id": "G003", "c": "G", "d": 3, "q": "In welchem Jahr taucht der Ortsname erstmals als „Osnabrugga“ auf?", "a": ["851", "712", "1012", "1171"], "e": "851 wird der Name „Osnabrugga“ erstmals erwähnt."},
+{"id": "G004", "c": "G", "d": 2, "q": "Welche Schlacht gewann Karl der Große 783 bei Osnabrück gegen den Sachsenherzog Widukind?", "a": ["Schlacht an der Hase", "Schlacht im Teutoburger Wald", "Schlacht am Lechfeld", "Schlacht bei Minden"], "e": "Die Schlacht an der Hase fand 783 in der Nähe von Osnabrück statt."},
+{"id": "G005", "c": "G", "d": 2, "q": "Von welchem Kaiser bekam Osnabrück 1171 Stadtrechte?", "a": ["Friedrich I. Barbarossa", "Karl der Große", "Otto IV.", "Heinrich VI."], "e": "Barbarossa verlieh 1171 Rechte – ein Faksimile der Urkunde liegt in der Rathaus-Schatzkammer."},
+{"id": "G006", "c": "G", "d": 2, "q": "In welchem Jahr erhielt Osnabrück von Barbarossa Stadtrechte?", "a": ["1171", "1071", "1271", "1371"], "e": "1171 – deshalb wird dieses Jahr oft als Stadtgründungsdatum genannt."},
+{"id": "G007", "c": "G", "d": 3, "q": "Wann wurden Altstadt und Neustadt Osnabrück vereinigt?", "a": ["1306", "1171", "1412", "1543"], "e": "Am 3. August 1306 schlossen sich Alt- und Neustadt zusammen."},
+{"id": "G008", "c": "G", "d": 2, "q": "Seit wann war Osnabrück Mitglied der Hanse?", "a": ["1412", "1171", "1648", "1803"], "e": "1412 trat Osnabrück der Hanse bei."},
+{"id": "G009", "c": "G", "d": 3, "q": "Welche Rolle hatte Osnabrück in der Hanse?", "a": ["Prinzipalstadt des westfälischen Quartiers", "Tagungsort aller Hansetage", "Sitz des Kontors in London", "Gründungsstadt der Hanse"], "e": "Osnabrück war eine führende Stadt im westfälischen Quartier der Hanse."},
+{"id": "G010", "c": "G", "d": 3, "q": "Wann trat Osnabrück aus dem modernen Städtebund „Die Hanse“ aus?", "a": ["2024", "1995", "2008", "2016"], "e": "Im Dezember 2024 erklärte Osnabrück den Austritt aus dem Städtebund."},
+{"id": "G011", "c": "G", "d": 3, "q": "Welcher Anführer eines Bürgeraufstands wurde 1489 in Osnabrück hingerichtet?", "a": ["Johann Lenethun", "Hermann Bonnus", "Justus Möser", "Gerhard von Gülich"], "e": "Johann Lenethun führte 1488/89 einen Bürgeraufstand an."},
+{"id": "G012", "c": "G", "d": 2, "q": "Wer führte 1543 die evangelische Kirchenordnung in Osnabrück ein?", "a": ["Hermann Bonnus", "Martin Luther", "Philipp Melanchthon", "Johannes Bugenhagen"], "e": "Der Reformator Hermann Bonnus – nach ihm ist die Bonnuskirche in der Weststadt benannt."},
+{"id": "G013", "c": "G", "d": 3, "q": "Wie schlimm trafen Pest, Pocken und Hungersnot Osnabrück zwischen 1575 und 1580?", "a": ["Rund 75 % der Bevölkerung starben", "Rund 5 % starben", "Rund 20 % starben", "Rund 40 % starben"], "e": "Rund drei Viertel der Einwohner kamen ums Leben."},
+{"id": "G014", "c": "G", "d": 3, "q": "Wie viele Menschen wurden in Osnabrück bei der Hexenverfolgung etwa hingerichtet?", "a": ["Rund 280", "Rund 12", "Rund 50", "Rund 1.200"], "e": "Laut Wikipedia 276 Frauen und zwei Männer."},
+{"id": "G015", "c": "G", "d": 3, "q": "In welchem Jahr gab es den großen Osnabrücker Stadtbrand (11. März)?", "a": ["1613", "1813", "1513", "1713"], "e": "Am 11. März 1613 brannte ein großer Teil der Stadt."},
+{"id": "G016", "c": "G", "d": 3, "q": "Wie hieß die Zitadelle, die ab 1629 in Osnabrück gebaut wurde?", "a": ["Petersburg", "Marienburg", "Katharinenburg", "Hegerburg"], "e": "Die Petersburg wurde 1648 von Bürgern wieder geschleift."},
+{"id": "G017", "c": "G", "d": 3, "q": "Was machten Osnabrücker Bürger 1648 mit der Zitadelle Petersburg?", "a": ["Sie rissen sie nieder", "Sie machten sie zum Rathaus", "Sie übergaben sie Schweden", "Sie bauten sie zur Kirche um"], "e": "Die verhasste Zwingburg des katholischen Bischofs wurde geschleift."},
+{"id": "G018", "c": "G", "d": 1, "q": "Welchen Krieg beendete der Westfälische Friede?", "a": ["Dreißigjähriger Krieg", "Siebenjähriger Krieg", "Hundertjähriger Krieg", "Spanischer Erbfolgekrieg"], "e": "Der Westfälische Friede beendete 1648 den Dreißigjährigen Krieg."},
+{"id": "G019", "c": "G", "d": 1, "q": "In welchem Jahr wurde der Westfälische Friede geschlossen?", "a": ["1648", "1618", "1748", "1548"], "e": "1648 – 1618 war dagegen der Kriegsbeginn."},
+{"id": "G020", "c": "G", "d": 2, "q": "An welchem Tag wurde der Friede von der Osnabrücker Rathaustreppe verkündet?", "a": ["25. Oktober 1648", "1. Januar 1648", "24. Dezember 1648", "8. Mai 1648"], "e": "Am 25. Oktober 1648 – daran erinnert heute das Steckenpferdreiten."},
+{"id": "G021", "c": "G", "d": 2, "q": "In welcher zweiten Stadt wurde parallel zu Osnabrück über den Frieden verhandelt?", "a": ["Münster", "Bielefeld", "Paderborn", "Köln"], "e": "Osnabrück und Münster teilten sich die Verhandlungen."},
+{"id": "G022", "c": "G", "d": 2, "q": "Mit wem verhandelte der Kaiser in Osnabrück vor allem?", "a": ["Mit Schweden und den protestantischen Reichsständen", "Mit Frankreich", "Mit Spanien", "Mit dem Papst"], "e": "Frankreich verhandelte in Münster, Schweden und die Protestanten in Osnabrück."},
+{"id": "G023", "c": "G", "d": 1, "q": "Welchen Beinamen trägt Osnabrück wegen des Friedens von 1648?", "a": ["Friedensstadt", "Kaiserstadt", "Domstadt des Nordens", "Stadt der Türme"], "e": "„Osnabrück – Die Friedensstadt“ ist sogar Teil des städtischen Designs."},
+{"id": "G024", "c": "G", "d": 2, "q": "Wie viele Porträts europäischer Gesandter hängen im Friedenssaal des Rathauses?", "a": ["42", "12", "88", "150"], "e": "42 Gesandtenporträts plus drei Herrscherbilder."},
+{"id": "G025", "c": "G", "d": 3, "q": "Welche drei Herrscher sind zusätzlich im Friedenssaal abgebildet?", "a": ["Christina von Schweden, Ludwig XIV., Ferdinand III.", "Gustav Adolf, Richelieu, Karl V.", "Elisabeth I., Philipp II., Rudolf II.", "Friedrich der Große, Maria Theresia, Peter der Große"], "e": "Die Herrscher der wichtigsten Verhandlungsparteien von 1648."},
+{"id": "G026", "c": "G", "d": 3, "q": "Was regelte die „Immerwährende Kapitulation“ von 1650 für das Bistum?", "a": ["Katholische und evangelische Fürstbischöfe wechselten sich ab", "Das Bistum wurde aufgelöst", "Osnabrück trat aus der Hanse aus", "Osnabrück fiel an Schweden"], "e": "Osnabrück wurde so der erste konfessionell paritätische Staat auf deutschem Boden."},
+{"id": "G027", "c": "G", "d": 2, "q": "Als was gilt das Hochstift Osnabrück nach 1650?", "a": ["Erster konfessionell paritätischer Staat auf deutschem Gebiet", "Erste Republik auf deutschem Boden", "Erste freie Reichsstadt Westfalens", "Erstes rein evangelisches Bistum"], "e": "Katholiken und Protestanten waren gleichgestellt."},
+{"id": "G028", "c": "G", "d": 2, "q": "Ab welchem Jahr wurde das Osnabrücker Schloss gebaut?", "a": ["1667", "1567", "1767", "1867"], "e": "Baubeginn 1667, bezugsfertig 1673."},
+{"id": "G029", "c": "G", "d": 2, "q": "Welcher Fürstbischof ließ das Osnabrücker Schloss bauen?", "a": ["Ernst August I. von Braunschweig-Lüneburg", "Franz Wilhelm von Wartenberg", "Clemens August von Bayern", "Konrad III. von Diepholz"], "e": "Der protestantische Bischof Ernst August I. – mit seiner Frau Sophie."},
+{"id": "G030", "c": "G", "d": 2, "q": "Welche Fürstin prägte mit ihren Ideen den Osnabrücker Schlossgarten?", "a": ["Sophie von der Pfalz", "Maria Stuart", "Christina von Schweden", "Luise von Preußen"], "e": "Sophie von der Pfalz, Frau von Ernst August I."},
+{"id": "G031", "c": "G", "d": 3, "q": "Welcher König von Großbritannien starb 1727 im Osnabrücker Schloss?", "a": ["Georg I.", "Georg III.", "Wilhelm III.", "Jakob II."], "e": "Georg I. starb auf der Reise nach Hannover im Schloss seines Bruders."},
+{"id": "G032", "c": "G", "d": 3, "q": "Für welchen berühmten Garten war der Osnabrücker Schlossgarten Vorbild?", "a": ["Großer Garten in Herrenhausen", "Park Sanssouci", "Englischer Garten München", "Schlossgarten Schwetzingen"], "e": "Sophie vermisste ihren Osnabrücker Garten und ließ sich in Hannover davon inspirieren."},
+{"id": "G033", "c": "G", "d": 3, "q": "Welcher Sohn von Ernst August I. kam 1674 im Osnabrücker Schloss zur Welt?", "a": ["Ernst August II.", "Georg Ludwig", "Friedrich Wilhelm", "Karl Philipp"], "e": "Ernst August II. wurde später selbst Bischof von Osnabrück."},
+{"id": "G034", "c": "G", "d": 3, "q": "Welcher britische Prinz war ab 1764 Fürstbischof von Osnabrück?", "a": ["Friedrich, Herzog von York", "Prinz Albert", "Wilhelm IV.", "Georg IV."], "e": "Unter Friedrich von York wurde das verfallene Schloss renoviert."},
+{"id": "G035", "c": "G", "d": 2, "q": "Zu welchem Staat kam Osnabrück 1803?", "a": ["Hannover", "Preußen", "Oldenburg", "Bayern"], "e": "Mit der Säkularisation fiel das Hochstift an Hannover."},
+{"id": "G036", "c": "G", "d": 3, "q": "Zu welchem Staat gehörte Osnabrück ab 1807?", "a": ["Königreich Westphalen", "Großherzogtum Berg", "Königreich Sachsen", "Königreich Holland"], "e": "Napoleon schuf das Königreich Westphalen."},
+{"id": "G037", "c": "G", "d": 3, "q": "Zu wem gehörte Osnabrück ab 1810?", "a": ["Kaiserreich Frankreich", "Königreich Preußen", "Königreich Holland", "Großherzogtum Oldenburg"], "e": "Für einige Jahre war Osnabrück direkt französisch."},
+{"id": "G038", "c": "G", "d": 2, "q": "Zu welchem Staat gehörte Osnabrück ab 1866?", "a": ["Preußen", "Bayern", "Österreich", "Oldenburg"], "e": "Nach 1866 wurde Hannover preußische Provinz – und Osnabrück damit preußisch."},
+{"id": "G039", "c": "G", "d": 2, "q": "An welcher Schlacht nahmen 1815 rund 400 Osnabrücker Soldaten teil?", "a": ["Waterloo", "Leipzig", "Austerlitz", "Jena und Auerstedt"], "e": "Sie kämpften bei Waterloo unter britischem Oberkommando."},
+{"id": "G040", "c": "G", "d": 1, "q": "Welches Bauwerk erinnert an die Osnabrücker Soldaten von Waterloo?", "a": ["Das Heger Tor", "Der Bucksturm", "Der Pernickelturm", "Der Bürgergehorsam"], "e": "Offiziell heißt es Waterloo-Tor, im Volksmund Heger Tor."},
+{"id": "G041", "c": "G", "d": 2, "q": "In welchem Jahr wurde das Waterloo-Tor (Heger Tor) errichtet?", "a": ["1817", "1648", "1871", "1912"], "e": "1817, zwei Jahre nach der Schlacht."},
+{"id": "G042", "c": "G", "d": 3, "q": "Wer stiftete das Waterloo-Tor?", "a": ["Gerhard Friedrich von Gülich", "Justus Möser", "Johann Carl Bertram Stüve", "Ernst August II."], "e": "Der Osnabrücker Bürger Dr. Gerhard Friedrich von Gülich stiftete 1.000 Taler."},
+{"id": "G043", "c": "G", "d": 3, "q": "Welches antike Bauwerk war Vorbild für das Waterloo-Tor?", "a": ["Titusbogen in Rom", "Kolosseum", "Pantheon", "Hadrianstor in Athen"], "e": "Ein klassizistisches Triumphtor nach dem Vorbild des Titusbogens."},
+{"id": "G044", "c": "G", "d": 3, "q": "Unter wessen Oberkommando kämpften die Osnabrücker Soldaten bei Waterloo?", "a": ["Britischem", "Preußischem", "Französischem", "Russischem"], "e": "Darunter auch Soldaten der King's German Legion."},
+{"id": "G045", "c": "G", "d": 2, "q": "Wann bekam Osnabrück Anschluss an die Eisenbahn (Hannoversche Westbahn)?", "a": ["1855", "1835", "1895", "1910"], "e": "1855 – der Turmbahnhof folgte 1895."},
+{"id": "G046", "c": "G", "d": 2, "q": "In welchem Jahr wurde der Osnabrücker Turmbahnhof eingeweiht?", "a": ["1895", "1855", "1925", "1965"], "e": "1895 – zwei Bahnstrecken kreuzen sich dort auf zwei Ebenen."},
+{"id": "G047", "c": "G", "d": 2, "q": "Was eröffnete Herbert Eklöh 1938 in Osnabrück?", "a": ["Den ersten Selbstbedienungs-Supermarkt Deutschlands", "Die erste Diskothek Deutschlands", "Das erste Kino Westfalens", "Die erste Tankstelle Niedersachsens"], "e": "Osnabrück gilt als Geburtsort des deutschen SB-Supermarkts."},
+{"id": "G048", "c": "G", "d": 2, "q": "Was geschah 1938 mit der Osnabrücker Synagoge?", "a": ["Sie wurde in der Pogromnacht niedergebrannt", "Sie wurde zum Museum", "Sie wurde verkauft", "Sie wurde versetzt"], "e": "Die Synagoge in der Rolandstraße wurde im November 1938 zerstört."},
+{"id": "G049", "c": "G", "d": 3, "q": "Wohin führte die erste Deportation Osnabrücker Juden im Dezember 1941?", "a": ["Riga", "Theresienstadt", "Auschwitz", "Minsk"], "e": "Am 13. Dezember 1941 nach Riga; es folgten Theresienstadt und Auschwitz."},
+{"id": "G050", "c": "G", "d": 3, "q": "Welche Behörde saß ab 1938 im Westflügel des Osnabrücker Schlosses?", "a": ["Die Gestapo", "Das Finanzamt", "Die Stadtbibliothek", "Das Standesamt"], "e": "Im Keller gab es Haftzellen – heute ist dort die Gedenkstätte Gestapokeller."},
+{"id": "G051", "c": "G", "d": 3, "q": "Seit wann gibt es die Gedenkstätte Gestapokeller im Schloss?", "a": ["2001", "1965", "1985", "2015"], "e": "Seit 2001; eine Gedenktafel gab es bereits seit 1995."},
+{"id": "G052", "c": "G", "d": 2, "q": "Wie viele Luftangriffe erlebte Osnabrück im Zweiten Weltkrieg?", "a": ["79", "7", "19", "179"], "e": "79 Angriffe zerstörten große Teile der Stadt."},
+{"id": "G053", "c": "G", "d": 2, "q": "Zu wie viel Prozent wurde die Osnabrücker Altstadt im Krieg zerstört?", "a": ["94 %", "30 %", "50 %", "70 %"], "e": "Die Altstadt war fast vollständig zerstört, das Stadtgebiet zu rund 65 %."},
+{"id": "G054", "c": "G", "d": 3, "q": "Wann war der letzte Luftangriff auf Osnabrück?", "a": ["25. März 1945", "6. Juni 1944", "24. Dezember 1944", "20. April 1945"], "e": "Am Palmsonntag 1945 – dabei brannte auch St. Katharinen."},
+{"id": "G055", "c": "G", "d": 3, "q": "Wann wurde Osnabrück im Zweiten Weltkrieg besetzt?", "a": ["4. April 1945", "30. Januar 1945", "1. Mai 1945", "15. Juni 1945"], "e": "Britische Truppen besetzten die Stadt am 4. April 1945."},
+{"id": "G056", "c": "G", "d": 2, "q": "An welchem Tag brannte das Rathaus bei einem Luftangriff aus?", "a": ["13. September 1944", "9. November 1938", "1. September 1939", "8. Mai 1945"], "e": "Die Einrichtung war zum Glück vorher ausgelagert worden."},
+{"id": "G057", "c": "G", "d": 2, "q": "Wann wurde das Rathaus nach dem Krieg wiedereröffnet?", "a": ["1948", "1955", "1963", "1972"], "e": "Am 24. Oktober 1948 – pünktlich zur 300-Jahr-Feier des Friedens."},
+{"id": "G058", "c": "G", "d": 3, "q": "Wogegen wurde beim Wiederaufbau des Rathauses teilweise Baumaterial getauscht?", "a": ["Kohle", "Zigaretten", "Kaffee", "Butter"], "e": "In der Nachkriegszeit war Kohle eine wichtige Tauschware."},
+{"id": "G059", "c": "G", "d": 2, "q": "Welches Land hatte bis 2009 eine große Garnison in Osnabrück?", "a": ["Großbritannien", "USA", "Frankreich", "Niederlande"], "e": "Osnabrück war lange einer der größten britischen Standorte außerhalb Großbritanniens."},
+{"id": "G060", "c": "G", "d": 3, "q": "In welchem Jahr verließ der letzte britische Kommandeur Osnabrück?", "a": ["2009", "1994", "1975", "2019"], "e": "Am 31. März 2009 endete die britische Garnisonszeit."},
+{"id": "G061", "c": "G", "d": 3, "q": "Welche Organisation verübte 1989 und 1996 Anschläge auf die britische Garnison in Osnabrück?", "a": ["IRA", "RAF", "ETA", "Rote Brigaden"], "e": "Die irisch-republikanische IRA griff die britischen Kasernen an."},
+{"id": "G062", "c": "G", "d": 2, "q": "Wann bekam Osnabrück Anschluss an die Autobahn A1?", "a": ["1968", "1938", "1958", "1988"], "e": "1968 wurde die A1 bei Osnabrück eröffnet."},
+{"id": "G063", "c": "G", "d": 2, "q": "In welchem Jahr kamen Gebietsreform und Fußgängerzone?", "a": ["1972", "1952", "1992", "2002"], "e": "1972 wurden Nachbargemeinden eingemeindet und die Fußgängerzone eingerichtet."},
+{"id": "G064", "c": "G", "d": 2, "q": "Welcher Papst besuchte Osnabrück 1980?", "a": ["Johannes Paul II.", "Benedikt XVI.", "Paul VI.", "Franziskus"], "e": "Rund 140.000 Menschen kamen zum Papstbesuch."},
+{"id": "G065", "c": "G", "d": 3, "q": "Wie viele Menschen kamen etwa zum Papstbesuch 1980?", "a": ["140.000", "14.000", "1,4 Millionen", "4.000"], "e": "Rund 140.000 Teilnehmende."},
+{"id": "G066", "c": "G", "d": 2, "q": "Wofür war Osnabrück im Jahr 2000 Standort?", "a": ["Expo 2000", "Fußball-WM", "Olympische Spiele", "Bundesgartenschau"], "e": "Die Expo fand in Hannover statt, mit Projekten in ganz Niedersachsen."},
+{"id": "G067", "c": "G", "d": 2, "q": "Welche Großveranstaltung fand 2008 in Osnabrück statt?", "a": ["Der Katholikentag", "Der Evangelische Kirchentag", "Die Bundesgartenschau", "Der Tag der Deutschen Einheit"], "e": "2008 war Osnabrück Gastgeber des Katholikentags."},
+{"id": "G068", "c": "G", "d": 2, "q": "Welche Auszeichnung erhielt das Osnabrücker Rathaus 2015?", "a": ["Europäisches Kulturerbe-Siegel", "UNESCO-Welterbe-Titel", "Titel „Grüne Hauptstadt Europas“", "Deutscher Architekturpreis"], "e": "Als Stätte des Westfälischen Friedens."},
+{"id": "G069", "c": "G", "d": 2, "q": "Welchen Preis gewann Osnabrück 2019 in der Kategorie Großstadt?", "a": ["Deutscher Nachhaltigkeitspreis", "Europäische Kulturhauptstadt", "Deutscher Städtebaupreis", "Grüne Hauptstadt Europas"], "e": "2019 gewann Osnabrück den Deutschen Nachhaltigkeitspreis."},
+{"id": "G070", "c": "G", "d": 2, "q": "Welches große Fest fand 2019 in Osnabrück statt?", "a": ["Deutsches Musikfest", "Kieler Woche", "Bundesgartenschau", "Tag der Deutschen Einheit"], "e": "2019 war Osnabrück Gastgeber des Deutschen Musikfests."},
+{"id": "G071", "c": "G", "d": 2, "q": "Wann wurde das Osnabrücker Rathaus fertiggestellt?", "a": ["1512", "1312", "1712", "1648"], "e": "Baubeginn 1487, fertig 1512."},
+{"id": "G072", "c": "G", "d": 2, "q": "In welchem Baustil ist das Osnabrücker Rathaus gebaut?", "a": ["Spätgotik", "Barock", "Romanik", "Klassizismus"], "e": "Ein spätgotischer Bau mit hohem Walmdach."},
+{"id": "G073", "c": "G", "d": 3, "q": "Was zeigt die Bronzetürklinke am Rathaus?", "a": ["Die Jahreszahl 1648 und eine Taube", "Das Osnabrücker Rad", "Karl den Großen", "Einen Löwen"], "e": "Ein Friedenssymbol direkt an der Tür."},
+{"id": "G074", "c": "G", "d": 2, "q": "Welche Figur steht über dem Eingang des Rathauses?", "a": ["Karl der Große", "Friedrich Barbarossa", "Napoleon", "Widukind"], "e": "Daneben weitere Kaiserstatuen."},
+{"id": "G075", "c": "G", "d": 3, "q": "Von wem stammen die Kaiserstatuen am Rathaus?", "a": ["Geschenk des preußischen Königshauses", "Spende der Hanse", "Geschenk Napoleons", "Spende der britischen Armee"], "e": "Die Statuen kamen im 19. Jahrhundert aus Preußen."},
+{"id": "G076", "c": "G", "d": 3, "q": "Wie lang war die Menschenkette gegen den Irakkrieg 2003 zwischen Osnabrück und Münster?", "a": ["Rund 50 km", "Rund 5 km", "Rund 500 m", "Rund 150 km"], "e": "Etwa 40.000 Menschen bildeten eine Kette zwischen den beiden Friedensstädten."},
+{"id": "G077", "c": "G", "d": 2, "q": "Was ist der „Handgiftentag“ am 2. Januar?", "a": ["Der Tag, an dem der Friedenssaal noch als Ratssaal dient", "Ein Marktfest im Mai", "Ein Gedenktag für Remarque", "Ein mittelalterlicher Steuertag"], "e": "Nur an diesem Tag tagt der Rat traditionell im Friedenssaal."},
+{"id": "G078", "c": "G", "d": 3, "q": "Was ist der „Kaiserpokal“ in der Rathaus-Schatzkammer?", "a": ["Ein Prunkgefäß aus dem 13./14. Jahrhundert", "Ein Fußballpokal des VfL", "Ein Preis der Maiwoche", "Ein Bierkrug der Aktienbrauerei"], "e": "Das wertvollste Stück des Ratsschatzes."},
+{"id": "G079", "c": "G", "d": 2, "q": "Seit wann ist Osnabrück Großstadt (erstmals über 100.000 Einwohner)?", "a": ["1939", "1871", "1918", "1972"], "e": "1939 erstmals, durchgehend seit 1948."},
+{"id": "G080", "c": "G", "d": 3, "q": "Wann erreichte Osnabrück seinen historischen Einwohnerhöchststand?", "a": ["1995", "1939", "1965", "2020"], "e": "1995 mit rund 168.600 Einwohnern."},
+{"id": "G081", "c": "G", "d": 3, "q": "Welcher Oberbürgermeister (1869–1876) wurde später preußischer Finanzminister?", "a": ["Johannes von Miquel", "Hans-Jürgen Fip", "Erich Gaertner", "Justus Möser"], "e": "Johannes von Miquel machte später in Preußen Karriere."},
+{"id": "G082", "c": "G", "d": 2, "q": "Welche Stadt ist seit 1961 Osnabrücks erste Partnerstadt?", "a": ["Haarlem", "Angers", "Derby", "Greifswald"], "e": "Haarlem in den Niederlanden."},
+{"id": "G083", "c": "G", "d": 2, "q": "Welche französische Stadt ist Partnerstadt Osnabrücks?", "a": ["Angers", "Lyon", "Rouen", "Nantes"], "e": "Angers, seit 1964."},
+{"id": "G084", "c": "G", "d": 2, "q": "Welche englische Stadt ist Partnerstadt Osnabrücks?", "a": ["Derby", "Leeds", "York", "Bristol"], "e": "Derby, seit 1976."},
+{"id": "G085", "c": "G", "d": 3, "q": "Welche ostdeutsche Stadt wurde 1988 – noch vor dem Mauerfall – Partnerstadt?", "a": ["Greifswald", "Leipzig", "Rostock", "Dresden"], "e": "Greifswald, seit 1988."},
+{"id": "G086", "c": "G", "d": 3, "q": "Welche türkische Stadt ist seit 2004 Partnerstadt Osnabrücks?", "a": ["Çanakkale", "Izmir", "Bursa", "Antalya"], "e": "Çanakkale an den Dardanellen."},
+{"id": "G087", "c": "G", "d": 3, "q": "Welche portugiesische Stadt ist Partnerstadt Osnabrücks?", "a": ["Vila Real", "Porto", "Coimbra", "Faro"], "e": "Vila Real, seit 2005."},
+{"id": "G088", "c": "G", "d": 3, "q": "Welche russische Partnerschaft ruht seit 2022?", "a": ["Twer", "Kasan", "Samara", "Perm"], "e": "Die Partnerschaft mit Twer besteht seit 1991."},
+{"id": "G089", "c": "G", "d": 2, "q": "Welche Schule soll 804 von Karl dem Großen gegründet worden sein?", "a": ["Gymnasium Carolinum", "Ratsgymnasium", "Graf-Stauffenberg-Gymnasium", "Gymnasium in der Wüste"], "e": "Das Carolinum zählt zu den ältesten Schulen Deutschlands."},
+{"id": "G090", "c": "G", "d": 3, "q": "Was gilt für die Gründungsurkunde des Carolinum von 804?", "a": ["Sie gilt als Fälschung", "Sie liegt im Vatikan", "Sie verbrannte 1945", "Sie ist in Gold geschrieben"], "e": "Die Tradition ist alt – die Urkunde aber wohl nicht echt."},
+{"id": "G091", "c": "G", "d": 3, "q": "Seit wann hat Osnabrück einen Stadthafen?", "a": ["1916", "1876", "1956", "1996"], "e": "Seit 1916, angebunden über den Stichkanal."},
+{"id": "G092", "c": "G", "d": 3, "q": "Welches Verkehrsmittel fuhr von 1906 bis 1960 durch Osnabrück?", "a": ["Straßenbahn", "U-Bahn", "Seilbahn", "Schwebebahn"], "e": "Danach übernahmen Busse und bis 1968 O-Busse."},
+{"id": "G093", "c": "G", "d": 3, "q": "Bis wann fuhren in Osnabrück Oberleitungsbusse (O-Busse)?", "a": ["1968", "1928", "1990", "2010"], "e": "Der O-Bus fuhr bis 1968."},
+{"id": "G094", "c": "G", "d": 3, "q": "Wo hielt die schwedische Gesandtschaft während der Friedensverhandlungen Gottesdienste?", "a": ["In St. Katharinen", "Im Dom St. Peter", "In St. Johann", "In der Herz-Jesu-Kirche"], "e": "Die evangelischen Schweden nutzten die Katharinenkirche."},
+{"id": "G095", "c": "G", "d": 3, "q": "Welche Kirche war 1899 der erste katholische Neubau in Osnabrück nach der Reformation?", "a": ["Herz-Jesu-Kirche", "St. Marien", "St. Johann", "St. Katharinen"], "e": "Die Herz-Jesu-Kirche entstand 1899."},
+{"id": "G096", "c": "G", "d": 2, "q": "Welche Osnabrücker Hauptkirchen blieben nach der Reformation katholisch?", "a": ["Dom und St. Johann", "St. Marien und St. Katharinen", "Nur St. Marien", "Keine"], "e": "Marien und Katharinen wurden evangelisch."},
+{"id": "G097", "c": "G", "d": 3, "q": "In welchem Jahr wurden Stadtkreis und Landkreis Osnabrück gebildet?", "a": ["1885", "1815", "1919", "1946"], "e": "1885 in der preußischen Zeit."},
+{"id": "G098", "c": "G", "d": 3, "q": "Seit wann gibt es die Telgter Wallfahrt von Osnabrück aus?", "a": ["1852", "1648", "1952", "1752"], "e": "Seit 1852 pilgern Osnabrücker nach Telgte."},
+{"id": "V001", "c": "V", "d": 1, "q": "Welche Vereinsfarben trägt der VfL Osnabrück?", "a": ["Lila und Weiß", "Blau und Weiß", "Grün und Weiß", "Rot und Weiß"], "e": "Lila-Weiß – deshalb „die Lila-Weißen“."},
+{"id": "V002", "c": "V", "d": 1, "q": "Wie heißt das Heimstadion des VfL Osnabrück?", "a": ["Bremer Brücke", "Hasestadion", "Illoshöhe", "Westerberg-Arena"], "e": "Die Bremer Brücke ist ein reines Fußballstadion."},
+{"id": "V003", "c": "V", "d": 1, "q": "Wie werden die Spieler und Fans des VfL oft genannt?", "a": ["Die Lila-Weißen", "Die Knappen", "Die Fohlen", "Die Zebras"], "e": "Nach den Vereinsfarben."},
+{"id": "V004", "c": "V", "d": 2, "q": "An welchem Datum wurde der Vorgängerverein FC 1899 gegründet?", "a": ["17. April 1899", "1. Mai 1900", "24. Dezember 1899", "9. September 1909"], "e": "Am 17. April 1899 – der Ursprung des VfL."},
+{"id": "V005", "c": "V", "d": 2, "q": "Wie hieß der erste Fußballverein in Osnabrück, aus dem der VfL hervorging?", "a": ["FC 1899", "SC Rapid", "Spiel und Sport", "Osnabrücker Turnerbund"], "e": "Der FC 1899 war der erste Fußballclub der Stadt."},
+{"id": "V006", "c": "V", "d": 3, "q": "Wer war Gründungsvorsitzender des FC 1899?", "a": ["August Wessel", "Addi Vetter", "Hartwig Piepenbrock", "Udo Lattek"], "e": "August Wessel stand dem jungen Verein vor."},
+{"id": "V007", "c": "V", "d": 3, "q": "Aus wie vielen Straßenfußballmannschaften entstand der FC 1899?", "a": ["Drei", "Zwei", "Fünf", "Elf"], "e": "Drei Straßenteams schlossen sich zusammen."},
+{"id": "V008", "c": "V", "d": 2, "q": "Seit wann trägt der Verein den Namen „VfL Osnabrück“?", "a": ["1925", "1899", "1945", "1963"], "e": "Der Name entstand 1925 nach einer Fusion."},
+{"id": "V009", "c": "V", "d": 3, "q": "Seit wann trägt der VfL die Farben Lila-Weiß?", "a": ["1938", "1899", "1925", "1974"], "e": "Seit der Wiedervereinigung mit dem SC Rapid 1938."},
+{"id": "V010", "c": "V", "d": 3, "q": "Mit welchem Verein vereinigte sich der VfL 1938 – was die Farben Lila-Weiß brachte?", "a": ["SC Rapid", "Spiel und Sport", "Preußen Münster", "Sportfreunde Lotte"], "e": "Der SC Rapid war zuvor ein Osnabrücker Rivale."},
+{"id": "V011", "c": "V", "d": 3, "q": "Welcher Osnabrücker Verein war ein historischer Lokalrivale des VfL?", "a": ["Spiel und Sport", "Schalke 04", "Werder Bremen", "Hannover 96"], "e": "„Spiel und Sport“ war früher ein Konkurrent in der Stadt."},
+{"id": "V012", "c": "V", "d": 2, "q": "In welchem Stadtteil liegt die Bremer Brücke?", "a": ["Schinkel", "Westerberg", "Weststadt", "Eversburg"], "e": "Im Osten der Stadt, im Schinkel."},
+{"id": "V013", "c": "V", "d": 2, "q": "Wann wurde die Bremer Brücke eröffnet?", "a": ["1933", "1899", "1955", "1974"], "e": "1933 – damit ist es eines der ältesten Profistadien."},
+{"id": "V014", "c": "V", "d": 2, "q": "Wie viele Zuschauer passen etwa in die Bremer Brücke?", "a": ["Rund 16.000", "Rund 6.000", "Rund 30.000", "Rund 50.000"], "e": "Knapp über 16.000, bei Heimspielen etwas weniger."},
+{"id": "V015", "c": "V", "d": 2, "q": "Was ist an der Lage der Bremer Brücke besonders?", "a": ["Sie liegt mitten in einem Wohngebiet", "Sie liegt auf dem Piesberg", "Sie liegt direkt am Hafen", "Sie liegt im Schlossgarten"], "e": "Die Häuser stehen direkt ums Stadion."},
+{"id": "V016", "c": "V", "d": 3, "q": "Welche Tribüne der Bremer Brücke wurde bei der Modernisierung 2008 neu gebaut?", "a": ["Nordtribüne", "Südtribüne", "Westtribüne", "Osttribüne"], "e": "2008 wurde u. a. eine neue Nordtribüne gebaut."},
+{"id": "V017", "c": "V", "d": 3, "q": "Was kostete die Modernisierung der Bremer Brücke 2008 etwa?", "a": ["Rund 5,5 Millionen Euro", "Rund 55 Millionen Euro", "Rund 550.000 Euro", "Rund 150 Millionen Euro"], "e": "Ein vergleichsweise kleines Budget."},
+{"id": "V018", "c": "V", "d": 2, "q": "Was für ein Stadion ist die Bremer Brücke?", "a": ["Ein reines Fußballstadion", "Ein Leichtathletikstadion", "Eine Mehrzweckarena mit Dach", "Ein Eishockeystadion"], "e": "Keine Laufbahn – die Fans sind nah dran."},
+{"id": "V019", "c": "V", "d": 3, "q": "Wo trainiert der VfL seit 2023?", "a": ["Sportanlage Schinkelberg", "Sportpark Gretesch", "Nettebad-Gelände", "Schlossgarten"], "e": "Die Trainingsanlage liegt in Schinkel-Ost."},
+{"id": "V020", "c": "V", "d": 2, "q": "Wie viele Mitglieder hatte der VfL Anfang 2025 etwa?", "a": ["Knapp 8.800", "Rund 800", "Rund 88.000", "Rund 28.000"], "e": "Damit ist er der mitgliederstärkste Sportverein der Stadt."},
+{"id": "V021", "c": "V", "d": 2, "q": "Welcher westfälische Nachbarverein ist der klassische Derbygegner des VfL?", "a": ["Preußen Münster", "Werder Bremen", "Schalke 04", "Hannover 96"], "e": "Das Derby gegen Münster ist für viele Fans das wichtigste Spiel."},
+{"id": "V022", "c": "V", "d": 2, "q": "Welcher Verein aus dem Emsland zählt zu den Rivalen des VfL?", "a": ["SV Meppen", "Eintracht Braunschweig", "VfL Wolfsburg", "Holstein Kiel"], "e": "Auch gegen Meppen sind die Spiele emotional."},
+{"id": "V023", "c": "V", "d": 2, "q": "Welcher ostwestfälische Verein gehört ebenfalls zu den Rivalen?", "a": ["Arminia Bielefeld", "1. FC Köln", "Fortuna Düsseldorf", "MSV Duisburg"], "e": "Bielefeld liegt nur gut 50 km entfernt."},
+{"id": "V024", "c": "V", "d": 3, "q": "In welcher Liga spielte der VfL bis 1963 – damals die höchste Spielklasse?", "a": ["Oberliga Nord", "Bundesliga", "Regionalliga West", "Gauliga Westfalen"], "e": "Vor Gründung der Bundesliga war die Oberliga Nord erstklassig."},
+{"id": "V025", "c": "V", "d": 2, "q": "Wie oft wurde der VfL Meister der 3. Liga?", "a": ["Zweimal", "Einmal", "Dreimal", "Nie"], "e": "2010 und 2019 – damit gilt er als Rekordmeister der 3. Liga."},
+{"id": "V026", "c": "V", "d": 2, "q": "In welchen Jahren wurde der VfL Meister der 3. Liga?", "a": ["2010 und 2019", "2008 und 2023", "2011 und 2020", "2007 und 2017"], "e": "Beide Male folgte der Aufstieg in die 2. Bundesliga."},
+{"id": "V027", "c": "V", "d": 2, "q": "Welchen Titel holte der VfL 1995?", "a": ["Deutscher Amateurmeister", "DFB-Pokal", "Deutsche Meisterschaft", "UI-Cup"], "e": "1995 wurde der VfL Deutscher Amateurmeister."},
+{"id": "V028", "c": "V", "d": 3, "q": "Wie oft wurde der VfL Meister der Regionalliga Nord?", "a": ["Fünfmal", "Einmal", "Zweimal", "Zehnmal"], "e": "1969, 1970, 1971, 1999 und 2000."},
+{"id": "V029", "c": "V", "d": 3, "q": "In welchem Jahr gewann der VfL den Nordpokal?", "a": ["1958", "1978", "1998", "1938"], "e": "1958."},
+{"id": "V030", "c": "V", "d": 3, "q": "Wie oft gewann der VfL bis einschließlich 2023 den Niedersachsenpokal (NFV-Pokal)?", "a": ["Fünfmal", "Einmal", "Dreimal", "Achtmal"], "e": "2005, 2013, 2015, 2017 und 2023."},
+{"id": "V031", "c": "V", "d": 3, "q": "In welchen Jahren nahm der VfL an der Endrunde um die Deutsche Meisterschaft teil?", "a": ["1939, 1940, 1950, 1952", "1963, 1964, 1965, 1966", "1970, 1971, 1972, 1973", "1990, 1995, 2000, 2005"], "e": "Vor der Bundesligazeit."},
+{"id": "V032", "c": "V", "d": 2, "q": "Welche Pokalsensation gelang dem VfL in der Saison 1978/79?", "a": ["5:4 beim FC Bayern München", "3:0 gegen Schalke 04", "2:1 gegen den HSV", "1:0 gegen Borussia Dortmund"], "e": "Ein Sieg in München – eine der größten Überraschungen der Vereinsgeschichte."},
+{"id": "V033", "c": "V", "d": 2, "q": "Welche zwei Bundesligisten warf der VfL im DFB-Pokal 2009/10 raus?", "a": ["Hamburger SV und Borussia Dortmund", "FC Bayern und Schalke 04", "Werder Bremen und Wolfsburg", "1. FC Köln und Gladbach"], "e": "Gegen den HSV 7:5 nach Elfmeterschießen, gegen den BVB 3:2."},
+{"id": "V034", "c": "V", "d": 3, "q": "Wie endete das Pokalspiel gegen den HSV 2009?", "a": ["7:5 nach Elfmeterschießen", "1:0", "3:3 nach Verlängerung", "4:2"], "e": "Nach Elfmeterschießen siegte der VfL."},
+{"id": "V035", "c": "V", "d": 3, "q": "Wie besiegte der VfL Borussia Dortmund im DFB-Pokal 2009/10?", "a": ["3:2", "1:0", "5:4", "2:1 nach Verlängerung"], "e": "Ein 3:2-Erfolg gegen den BVB."},
+{"id": "V036", "c": "V", "d": 2, "q": "Gegen wen gewann der VfL in der 1. Pokalrunde 2017/18 mit 3:1?", "a": ["Hamburger SV", "FC Bayern", "RB Leipzig", "Borussia Dortmund"], "e": "Wieder einmal traf es den HSV."},
+{"id": "V037", "c": "V", "d": 3, "q": "Wie schied der VfL 2015/16 im DFB-Pokal gegen RB Leipzig aus?", "a": ["Am grünen Tisch", "Im Elfmeterschießen", "Nach einem 0:6", "Wegen Nebels"], "e": "Das Spiel wurde abgebrochen und für Leipzig gewertet."},
+{"id": "V038", "c": "V", "d": 2, "q": "Wer schaltete den VfL 2001/02 in der 2. Pokalrunde aus (0:2)?", "a": ["FC Bayern München", "Hansa Rostock", "Werder Bremen", "1. FC Nürnberg"], "e": "Nach einem 2:1 gegen Hansa Rostock kam das Aus gegen die Bayern."},
+{"id": "V039", "c": "V", "d": 3, "q": "Gegen wen gewann der VfL in der 1. Pokalrunde 2001/02 mit 2:1?", "a": ["Hansa Rostock", "FC Bayern", "Hamburger SV", "Hertha BSC"], "e": "2:1 gegen den Bundesligisten aus Rostock."},
+{"id": "V040", "c": "V", "d": 2, "q": "Wer ist laut Wikipedia Rekordspieler des VfL?", "a": ["Joe Enochs", "Gerd-Volker Schock", "Addi Vetter", "Uwe Brunn"], "e": "Joe Enochs spielte von 1996 bis 2008 für den VfL."},
+{"id": "V041", "c": "V", "d": 3, "q": "Wie viele Spiele bestritt Joe Enochs für den VfL?", "a": ["376", "176", "476", "276"], "e": "376 Pflichtspiele zwischen 1996 und 2008."},
+{"id": "V042", "c": "V", "d": 2, "q": "Aus welchem Land stammt VfL-Legende Joe Enochs?", "a": ["USA", "England", "Kanada", "Australien"], "e": "Der US-Amerikaner wurde in Osnabrück zur Kultfigur."},
+{"id": "V043", "c": "V", "d": 2, "q": "Welche Rolle hatte Joe Enochs nach seiner Spielerkarriere beim VfL?", "a": ["Trainer", "Präsident", "Stadionsprecher", "Zeugwart"], "e": "Er trainierte später die Profis."},
+{"id": "V044", "c": "V", "d": 3, "q": "Wie viele Tore erzielte Gerd-Volker Schock in 205 Spielen für den VfL?", "a": ["95", "25", "55", "145"], "e": "Ein starker Wert für einen Stürmer."},
+{"id": "V045", "c": "V", "d": 3, "q": "Wie oft wurde Addi Vetter Torschützenkönig der Oberliga Nord?", "a": ["Dreimal", "Einmal", "Zweimal", "Fünfmal"], "e": "Vetter spielte 1936–1940 und 1946–1954 für den VfL."},
+{"id": "V046", "c": "V", "d": 3, "q": "Wie viele A-Länderspiele bestritt VfL-Spieler Hans Haferkamp?", "a": ["Vier", "Eins", "Zehn", "Zwanzig"], "e": "Der Osnabrücker spielte viermal für Deutschland."},
+{"id": "V047", "c": "V", "d": 3, "q": "Wie viele Tore schoss Ernst-Otto Meyer 1951/52 als Torschützenkönig?", "a": ["28", "18", "38", "48"], "e": "28 Tore in einer Saison."},
+{"id": "V048", "c": "V", "d": 3, "q": "Wofür ist VfL-Torwart Uwe Brunn bekannt?", "a": ["Als Elfmeterheld im Jahr 2000", "Als Rekordtorschütze", "Als späterer Präsident", "Als Nationaltorwart"], "e": "Im Aufstiegsjahr 2000 hielt er entscheidende Elfmeter."},
+{"id": "V049", "c": "V", "d": 3, "q": "Wie viele Zweitligatore erzielte Heikko Glöde für den VfL?", "a": ["55", "15", "105", "35"], "e": "55 Tore in 146 Zweitligaspielen."},
+{"id": "V050", "c": "V", "d": 3, "q": "Welcher Torwart, 1915 in Osnabrück geboren, bestritt ein A-Länderspiel für Deutschland?", "a": ["Heinz Flotho", "Sepp Maier", "Toni Turek", "Hans Tilkowski"], "e": "Heinz Flotho spielte für den VfL."},
+{"id": "V051", "c": "V", "d": 2, "q": "Welcher spätere Meistertrainer (Bayern, Barcelona) trainierte von 1962 bis 1965 den VfL?", "a": ["Udo Lattek", "Otto Rehhagel", "Hennes Weisweiler", "Ernst Happel"], "e": "Udo Lattek sammelte in Osnabrück frühe Erfahrungen."},
+{"id": "V052", "c": "V", "d": 2, "q": "Mit welchem Trainer wurde der VfL 2019 Drittligameister?", "a": ["Daniel Thioune", "Karsten Baumann", "Jürgen Klopp", "Christian Streich"], "e": "Thioune führte den VfL in die 2. Bundesliga."},
+{"id": "V053", "c": "V", "d": 2, "q": "Mit welchem Trainer wurde der VfL 2010 Drittligameister?", "a": ["Karsten Baumann", "Daniel Thioune", "Claus-Dieter Wollitz", "Joe Enochs"], "e": "Karsten Baumann holte den Titel 2010."},
+{"id": "V054", "c": "V", "d": 3, "q": "Mit welchem Trainer stieg der VfL 2007 in die 2. Bundesliga auf?", "a": ["Claus-Dieter Wollitz", "Karsten Baumann", "Daniel Thioune", "Uwe Koschinat"], "e": "Claus-Dieter „Pele“ Wollitz."},
+{"id": "V055", "c": "V", "d": 2, "q": "Welcher Bruder eines Weltmeisters von 2014 trainierte den VfL?", "a": ["Tobias Schweinsteiger", "Felix Kroos", "Jonas Boateng", "Fabian Götze"], "e": "Tobias, Bruder von Bastian Schweinsteiger."},
+{"id": "V056", "c": "V", "d": 2, "q": "In welchem Jahr stieg der VfL zuletzt in die 2. Bundesliga auf, um ein Jahr später wieder abzusteigen?", "a": ["2023", "2019", "2010", "2007"], "e": "Aufstieg 2023, direkter Wiederabstieg 2024."},
+{"id": "V057", "c": "V", "d": 3, "q": "Welches dieser Jahre war KEIN Aufstiegsjahr des VfL in die 2. Liga?", "a": ["2015", "2007", "2010", "2019"], "e": "2015 gab es keinen Aufstieg."},
+{"id": "V058", "c": "V", "d": 3, "q": "In welchem Jahr stieg der VfL aus der Regionalliga in die 2. Bundesliga auf (mit Elfmeterheld Brunn)?", "a": ["2000", "1990", "2005", "1985"], "e": "Im Jahr 2000."},
+{"id": "V059", "c": "V", "d": 3, "q": "In welche Liga stieg der VfL 2008/09 ab?", "a": ["3. Liga", "Regionalliga Nord", "Oberliga Nord", "Bundesliga"], "e": "2009 ging es in die gerade neu gegründete 3. Liga."},
+{"id": "V060", "c": "V", "d": 3, "q": "In welche Liga stieg der VfL 1992/93 ab?", "a": ["Oberliga Nord", "Bezirksliga", "3. Liga", "Kreisliga"], "e": "Der Abstieg führte in die Oberliga Nord."},
+{"id": "V061", "c": "V", "d": 2, "q": "Wo feierte der VfL 2019 seinen Aufstieg?", "a": ["Am letzten Tag der Maiwoche", "Im Schlossgarten", "Auf dem Piesberg", "Im Zoo"], "e": "Die Aufstiegsfeier fiel auf den letzten Maiwochen-Tag."},
+{"id": "V062", "c": "V", "d": 3, "q": "Was war 2014 eine Premiere des VfL im deutschen Profifußball?", "a": ["Crowdfunding über Nachrangdarlehen", "Der Videobeweis", "Eine Cheftrainerin", "Ein Stadiondach aus Solarzellen"], "e": "Fans konnten dem Verein Geld leihen – das gab es vorher nicht."},
+{"id": "V063", "c": "V", "d": 3, "q": "Welchen Preis erhielt ein Projekt der VfL-Fanabteilung 2019?", "a": ["Julius-Hirsch-Preis", "Bambi", "Grimme-Preis", "Sepp-Herberger-Preis für Jugend"], "e": "Der DFB-Preis zeichnet Einsatz gegen Diskriminierung aus."},
+{"id": "V064", "c": "V", "d": 3, "q": "Seit wann hat der VfL eine eigene Fanabteilung?", "a": ["2013", "1925", "1980", "2020"], "e": "Seit 2013."},
+{"id": "V065", "c": "V", "d": 2, "q": "In welcher Sportart wurde der VfL Osnabrück 1969 Deutscher Meister?", "a": ["Basketball", "Handball", "Fußball", "Hockey"], "e": "Die Basketballer holten 1969 den Titel."},
+{"id": "V066", "c": "V", "d": 3, "q": "Wann wurde die Basketballabteilung des VfL aufgelöst?", "a": ["2016", "1970", "1990", "2024"], "e": "2016 – trotz Meistertitel 1969."},
+{"id": "V067", "c": "V", "d": 3, "q": "In welchen Jahren wurden die VfL-Tischtennisherren Deutscher Mannschaftsmeister?", "a": ["1966 und 1968", "1986 und 1988", "1956 und 1958", "2006 und 2008"], "e": "Tischtennis hatte beim VfL eine große Tradition."},
+{"id": "V068", "c": "V", "d": 3, "q": "Wann wurden die VfL-Tischtennisdamen Deutscher Mannschaftsmeister?", "a": ["1973", "1963", "1983", "1993"], "e": "1973."},
+{"id": "V069", "c": "V", "d": 2, "q": "Welcher Fußballprofi (Jahrgang 1999) aus Osnabrück wechselte vom VfL zu Borussia Dortmund?", "a": ["Steffen Tigges", "Marco Reus", "Julian Brandt", "Niklas Süle"], "e": "Tigges kommt aus Osnabrück."},
+{"id": "V070", "c": "V", "d": 2, "q": "Welcher Handball-Weltmeister von 2007 stammt aus Osnabrück?", "a": ["Holger Glandorf", "Pascal Hens", "Henning Fritz", "Dominik Klein"], "e": "Holger Glandorf, Jahrgang 1983."},
+{"id": "V071", "c": "V", "d": 3, "q": "Welcher Osnabrücker wurde 1988 Olympiasieger im Rudern?", "a": ["Thomas Möllenkamp", "Matthias Steiner", "Robert Harting", "Jan Frodeno"], "e": "Er gewann Gold in Seoul."},
+{"id": "V072", "c": "V", "d": 3, "q": "Welcher Basketballspieler (Jahrgang 1964) stammt aus Osnabrück?", "a": ["Christian Welp", "Dirk Nowitzki", "Detlef Schrempf", "Henning Harnisch"], "e": "Christian Welp spielte sogar in der NBA."},
+{"id": "V073", "c": "V", "d": 3, "q": "Was ist Ralf Holtmeyer (geb. 1956 in Osnabrück)?", "a": ["Rudertrainer", "Skispringer", "Formel-1-Ingenieur", "Schiedsrichter"], "e": "Er trainierte erfolgreich den Deutschland-Achter."},
+{"id": "V074", "c": "V", "d": 3, "q": "Womit wurde der Osnabrücker Frank Parlow Welt- und Europameister?", "a": ["Segeln", "Kanu", "Bobfahren", "Tischtennis"], "e": "Parlow war Segler."},
+{"id": "V075", "c": "V", "d": 3, "q": "In welcher Sportart war Hanns Aderhold (geb. 1919) Europameister?", "a": ["Wasserspringen", "Boxen", "Ringen", "Turnen"], "e": "Aderhold war Turm- und Kunstspringer."},
+{"id": "V076", "c": "V", "d": 3, "q": "Was war 1970 am Sportpark Gretesch besonders?", "a": ["Er hatte eine der ersten Kunststofflaufbahnen Deutschlands", "Er hatte das erste Flutlicht", "Er war das erste Stadion mit Dach", "Er hatte eine Eisbahn"], "e": "Heute ist er Landesleistungszentrum."},
+{"id": "V077", "c": "V", "d": 2, "q": "Für welche Sportart ist der Sportpark Gretesch Landesleistungszentrum?", "a": ["Leichtathletik", "Schwimmen", "Reiten", "Rudern"], "e": "Der Niedersächsische Leichtathletik-Verband nutzt ihn."},
+{"id": "V078", "c": "V", "d": 3, "q": "Wie heißt die große Sporthalle im Stadtteil Wüste?", "a": ["Schlosswallhalle", "Hasehalle", "Domhalle", "Westerberghalle"], "e": "Die Schlosswallhalle ist eine wichtige Halle für Ballsport."},
+{"id": "V079", "c": "V", "d": 2, "q": "Welches dieser Schwimmbäder gehört zu den Stadtwerken Osnabrück?", "a": ["Nettebad", "Ostseetherme", "Aquadrom", "Kristall-Therme"], "e": "Dazu kommen Moskaubad und Schinkelbad."},
+{"id": "V080", "c": "V", "d": 2, "q": "Welches ist das einzige natürliche Badegewässer der Stadt?", "a": ["Attersee", "Rubbenbruchsee", "Alfsee", "Dümmer"], "e": "Der Attersee dient als Badesee."},
+{"id": "V081", "c": "V", "d": 3, "q": "Wo kann man in Osnabrück rudern?", "a": ["Auf dem Stichkanal", "Auf der Hase in der Altstadt", "Auf dem Rubbenbruchsee", "Im Nettebad"], "e": "Die Bootshäuser liegen in Eversburg."},
+{"id": "V082", "c": "V", "d": 3, "q": "In welchem Stadtteil liegt die Osnabrücker Eissporthalle?", "a": ["Sonnenhügel", "Schinkel", "Weststadt", "Atter"], "e": "Dort gibt es auch eine Elektro-Kartbahn."},
+{"id": "V083", "c": "V", "d": 3, "q": "Wo finden in Osnabrück Grasbahnrennen statt?", "a": ["Auf der Nahner Waldbahn", "Am Piesberg", "Auf der Illoshöhe", "An der Bremer Brücke"], "e": "Die Nahner Waldbahn ist für Grasbahnrennen bekannt."},
+{"id": "V084", "c": "V", "d": 2, "q": "Gibt es einen Golfplatz im Osnabrücker Stadtgebiet?", "a": ["Nein, die nächsten liegen in Lotte und Bissendorf", "Ja, am Piesberg", "Ja, im Schlossgarten", "Ja, am Rubbenbruchsee"], "e": "Wer golfen will, muss raus aus der Stadt."},
+{"id": "V085", "c": "V", "d": 3, "q": "Wie lang ist der Piesberg-Ultra-Marathon etwa?", "a": ["Rund 60 km", "Rund 21 km", "Rund 42 km", "Rund 100 km"], "e": "Mit rund 2.100 Höhenmetern."},
+{"id": "K001", "c": "K", "d": 1, "q": "Zu welchem Stadtteil gehört das Katharinenviertel?", "a": ["Weststadt", "Innenstadt", "Westerberg", "Wüste"], "e": "Das Katharinenviertel ist der östliche Teil der Weststadt."},
+{"id": "K002", "c": "K", "d": 2, "q": "Welchen Teil der Weststadt bildet das Katharinenviertel?", "a": ["Den östlichen", "Den westlichen", "Den nördlichen", "Den südlichen"], "e": "Es grenzt im Osten an die Innenstadt."},
+{"id": "K003", "c": "K", "d": 2, "q": "Zwischen welchen Straßen liegt das Katharinenviertel?", "a": ["Lotter Straße und Martinistraße", "Iburger Straße und Sutthauser Straße", "Bramscher Straße und Hansastraße", "Natruper Straße und Wersener Straße"], "e": "Lotter Straße im Norden, Martinistraße im Süden."},
+{"id": "K004", "c": "K", "d": 1, "q": "Aus welcher Epoche stammen viele Häuser im Katharinenviertel?", "a": ["Gründerzeit", "Mittelalter", "Barock", "1970er-Jahre"], "e": "Typisch sind Altbauten aus der Gründerzeit."},
+{"id": "K005", "c": "K", "d": 1, "q": "Wie wird die Atmosphäre im Katharinenviertel oft beschrieben?", "a": ["Ruhig und grün", "Laut und industriell", "Hochhaus-geprägt", "Ländlich mit Bauernhöfen"], "e": "Grünflächen, ruhige Straßen und Altbauten prägen das Viertel."},
+{"id": "K006", "c": "K", "d": 2, "q": "Ab wann wurde das Katharinenviertel im Wesentlichen besiedelt?", "a": ["Ab 1843", "Ab 1648", "Ab 1906", "Ab 1960"], "e": "Ab 1843 wurde gebaut."},
+{"id": "K007", "c": "K", "d": 3, "q": "Warum konnte das Gebiet erst ab 1843 bebaut werden?", "a": ["Das Festungsgebot wurde aufgehoben", "Ein Sumpf wurde trockengelegt", "Ein Stadtbrand machte Platz", "Die Eisenbahn kam"], "e": "Vorher durfte vor der Festung nicht gebaut werden."},
+{"id": "K008", "c": "K", "d": 2, "q": "Was prägt den Verkehr im Katharinenviertel?", "a": ["Verkehrsberuhigte Zonen und Fahrradstraßen", "Ein Autobahnzubringer", "Eine Fußgängerzone mit Kaufhäusern", "Ein Güterbahnhof"], "e": "Das macht das Viertel so ruhig."},
+{"id": "K009", "c": "K", "d": 1, "q": "Welche Gruppe wohnt besonders häufig in der Weststadt?", "a": ["Studierende", "Landwirte", "Seeleute", "Bergleute"], "e": "Viele Studenten-WGs prägen das Viertel."},
+{"id": "K010", "c": "K", "d": 2, "q": "Warum leben so viele Studierende in der Weststadt?", "a": ["Sie liegt zwischen den Standorten von Uni und Hochschule", "Es gibt dort eine Kaserne", "Dort ist der Hauptbahnhof", "Dort sind alle Mensen"], "e": "Westerberg und Innenstadt sind schnell erreichbar."},
+{"id": "K011", "c": "K", "d": 2, "q": "Wie viele Einwohner hatte die Weststadt Ende 2022 etwa?", "a": ["Rund 9.400", "Rund 940", "Rund 94.000", "Rund 29.000"], "e": "9.403 Menschen auf 3,18 km²."},
+{"id": "K012", "c": "K", "d": 3, "q": "Wie groß ist die Weststadt etwa?", "a": ["3,18 km²", "0,3 km²", "31,8 km²", "318 km²"], "e": "3,18 Quadratkilometer."},
+{"id": "K013", "c": "K", "d": 3, "q": "An welche Stadtteile grenzt die Weststadt (außer der Innenstadt)?", "a": ["Westerberg, Wüste und Hellern", "Schinkel, Haste und Voxtrup", "Sutthausen, Nahne und Fledder", "Pye, Atter und Hafen"], "e": "Westerberg, Wüste und Hellern."},
+{"id": "K014", "c": "K", "d": 2, "q": "Welche Straße ist die Hauptverkehrsachse der Weststadt?", "a": ["Martinistraße", "Große Straße", "Johannisstraße", "Hansastraße"], "e": "Die Martinistraße."},
+{"id": "K015", "c": "K", "d": 2, "q": "Welche Einkaufsstraße beginnt hinter dem Heger Tor und führt durchs Katharinenviertel?", "a": ["Lotter Straße", "Große Straße", "Johannisstraße", "Hasestraße"], "e": "Auf der Lotter Straße gibt es viele kleine Läden."},
+{"id": "K016", "c": "K", "d": 3, "q": "Wie viele inhabergeführte Läden gibt es laut Stadtmarketing etwa auf der Lotter Straße?", "a": ["Über 60", "Etwa 6", "Über 600", "Etwa 15"], "e": "Über 60 Einzelgeschäfte plus Restaurants."},
+{"id": "K017", "c": "K", "d": 2, "q": "Welche Spielstätte des Theaters Osnabrück liegt an der Lotter Straße?", "a": ["emma-theater", "Theater am Domhof", "Lagerhalle", "OsnabrückHalle"], "e": "Das emma-theater an der Lotter Straße 6."},
+{"id": "K018", "c": "K", "d": 3, "q": "In welchem Baustil ist das Gebäude des emma-theaters?", "a": ["Neoromanisch", "Gotisch", "Bauhaus", "Barock"], "e": "Ein neoromanischer Bau."},
+{"id": "K019", "c": "K", "d": 3, "q": "Was war das emma-theater-Gebäude früher?", "a": ["Ein Gymnasium", "Ein Gefängnis", "Eine Brauerei", "Ein Kino"], "e": "Früher war dort das Ernst-Moritz-Arndt-Gymnasium."},
+{"id": "K020", "c": "K", "d": 3, "q": "Wann wurde die Synagoge in der Rolandstraße eröffnet?", "a": ["1906", "1856", "1936", "1969"], "e": "1906 – zerstört 1938."},
+{"id": "K021", "c": "K", "d": 2, "q": "Was geschah 1938 mit der Synagoge in der Rolandstraße?", "a": ["Sie wurde in Brand gesetzt und abgerissen", "Sie wurde zur Schule", "Sie wurde ein Museum", "Sie wurde nach Haste versetzt"], "e": "In der Pogromnacht 1938."},
+{"id": "K022", "c": "K", "d": 3, "q": "Wann wurde der Straßenabschnitt an der Alten Synagoge umbenannt?", "a": ["1978", "1948", "1998", "2018"], "e": "1978; ein Mahnmal kam 2004 dazu."},
+{"id": "K023", "c": "K", "d": 3, "q": "Seit wann erinnert ein Mahnmal an die Alte Synagoge?", "a": ["2004", "1958", "1988", "2018"], "e": "Seit 2004."},
+{"id": "K024", "c": "K", "d": 2, "q": "An welcher Straße steht die Neue Synagoge in der Weststadt?", "a": ["In der Barlage", "Lotter Straße", "Katharinenstraße", "Martinistraße"], "e": "In der Barlage."},
+{"id": "K025", "c": "K", "d": 2, "q": "Wann wurde die Neue Synagoge eingeweiht?", "a": ["1969", "1906", "1948", "1999"], "e": "1969, erweitert 2008/2010."},
+{"id": "K026", "c": "K", "d": 3, "q": "Wie viel kostete die Erweiterung der Neuen Synagoge (2008/2010) etwa?", "a": ["3,6 Millionen Euro", "360.000 Euro", "36 Millionen Euro", "1 Million Euro"], "e": "Rund 3,6 Millionen Euro."},
+{"id": "K027", "c": "K", "d": 2, "q": "Welcher ist der größte Friedhof Osnabrücks – in der Weststadt?", "a": ["Heger Friedhof", "Hasefriedhof", "Johannisfriedhof", "Waldfriedhof Dodesheide"], "e": "Der Heger Friedhof."},
+{"id": "K028", "c": "K", "d": 2, "q": "Welche evangelische Kirche in der Weststadt ist nach einem Reformator benannt?", "a": ["Bonnuskirche", "Lutherkirche", "Melanchthonkirche", "Calvinkirche"], "e": "Benannt nach Hermann Bonnus."},
+{"id": "K029", "c": "K", "d": 3, "q": "Welche Gottesdienste finden in der Bonnuskirche zusätzlich statt?", "a": ["Altkatholische", "Orthodoxe", "Anglikanische", "Methodistische"], "e": "Auch die altkatholische Gemeinde feiert hier ihre Gottesdienste."},
+{"id": "K030", "c": "K", "d": 2, "q": "Welche katholische Kirche steht in der Weststadt?", "a": ["St. Elisabeth", "St. Johann", "Herz-Jesu", "St. Joseph"], "e": "St. Elisabeth."},
+{"id": "K031", "c": "K", "d": 2, "q": "Welche Haltestelle der früheren Straßenbahnlinie 3 lag im Katharinenviertel?", "a": ["Arndtplatz", "Neumarkt", "Nikolaiort", "Rosenplatz"], "e": "Die Linie 3 fuhr über Martinistraße und Arndtplatz."},
+{"id": "K032", "c": "K", "d": 3, "q": "Wo hatte die Straßenbahnlinie 1 ihre Endhaltestelle in der Weststadt?", "a": ["Heger Friedhof", "Arndtplatz", "Illoshöhe", "Rheiner Landstraße"], "e": "Sie fuhr über die Lotter Straße bis zum Heger Friedhof."},
+{"id": "K033", "c": "K", "d": 2, "q": "Ab wann fuhr die Straßenbahn durch die Weststadt?", "a": ["1906", "1856", "1936", "1960"], "e": "1906 mit zwei Linien."},
+{"id": "K034", "c": "K", "d": 3, "q": "Was wurde aus dem Straßenbahndepot an der Lotter Straße?", "a": ["Ein Busdepot (bis 2006)", "Ein Theater", "Ein Supermarkt", "Eine Moschee"], "e": "Ab 1960 Busdepot, 2006 in die Gartlage verlegt."},
+{"id": "K035", "c": "K", "d": 3, "q": "Wohin wurde das Busdepot 2006 verlegt?", "a": ["Gartlage", "Hafen", "Eversburg", "Sutthausen"], "e": "In die Gartlage."},
+{"id": "K036", "c": "K", "d": 3, "q": "Welcher Musikclub eröffnete 1976 im Schweizerhaus an der Rheiner Landstraße?", "a": ["Hyde Park", "Ocambo", "Lagerhalle", "Rosenhof"], "e": "Der Hyde Park zog 1983 an den Fürstenauer Weg."},
+{"id": "K037", "c": "K", "d": 3, "q": "Wann wurde das Prießnitzbad in der Weststadt eröffnet?", "a": ["1921", "1881", "1951", "1971"], "e": "1921, ab 1926 mit Schwimmbecken."},
+{"id": "K038", "c": "K", "d": 3, "q": "Wer nutzte das Prießnitzbad bis 1953?", "a": ["Britische Truppen", "Der VfL", "Die Universität", "Die Polizei"], "e": "Nach dem Krieg nutzten es die Briten."},
+{"id": "K039", "c": "K", "d": 2, "q": "Welche Sportanlage liegt in der Weststadt?", "a": ["Illoshöhe", "Bremer Brücke", "Sportpark Gretesch", "Schinkelberg"], "e": "Die Illoshöhe – genutzt u. a. vom Osnabrücker Turnerbund."},
+{"id": "K040", "c": "K", "d": 2, "q": "Welcher Verein hat seinen Sitz an der Illoshöhe?", "a": ["Osnabrücker Turnerbund", "SV Meppen", "Preußen Münster", "Sportfreunde Lotte"], "e": "Der Osnabrücker Turnerbund (OTB)."},
+{"id": "K041", "c": "K", "d": 3, "q": "Welche Grundschule liegt in der Weststadt?", "a": ["Rückertschule", "Domschule", "Hafenschule", "Piesbergschule"], "e": "Dazu kommen Altstädter Schule und Elisabethschule."},
+{"id": "K042", "c": "K", "d": 3, "q": "Wo sitzt die Polizeidirektion Osnabrück?", "a": ["Im ehemaligen Sitz der Bezirksregierung am Heger-Tor-Wall", "Im Schloss", "Im Rathaus", "Am Piesberg"], "e": "In einem denkmalgeschützten Gebäude."},
+{"id": "K043", "c": "K", "d": 2, "q": "Welche Museen liegen am Heger Tor, an der Grenze zur Weststadt?", "a": ["Felix-Nussbaum-Haus und Kulturgeschichtliches Museum", "Zoo und Museum am Schölerberg", "Industriemuseum und Haseschacht", "Kunsthalle und Domschatz"], "e": "Dazu gehört auch das Akzisehaus."},
+{"id": "K044", "c": "K", "d": 2, "q": "Welche Postleitzahl hat das Katharinenviertel (z. B. Katharinenstraße)?", "a": ["49078", "49074", "49082", "49090"], "e": "49078 – die Altstadt um den Dom hat 49074."},
+{"id": "K045", "c": "K", "d": 3, "q": "In welcher Straße steht ein bekanntes Jugendstil-Studentenwohnheim des Viertels?", "a": ["Katharinenstraße", "Lotter Straße", "Herderstraße", "Martinistraße"], "e": "In der Katharinenstraße 42."},
+{"id": "K046", "c": "K", "d": 2, "q": "Nach welcher Heiligen sind Katharinenkirche und Katharinenviertel benannt?", "a": ["Katharina von Alexandrien", "Katharina von Siena", "Elisabeth von Thüringen", "Hildegard von Bingen"], "e": "Die Patronin von St. Katharinen ist Katharina von Alexandrien."},
+{"id": "K047", "c": "K", "d": 2, "q": "Wie hoch ist der Turm von St. Katharinen?", "a": ["Rund 103 Meter", "Rund 53 Meter", "Rund 153 Meter", "Rund 83 Meter"], "e": "Etwa 103 Meter – die höchste Kirche der Stadt."},
+{"id": "K048", "c": "K", "d": 2, "q": "Welche Konfession hat die St.-Katharinen-Kirche?", "a": ["Evangelisch-lutherisch", "Katholisch", "Reformiert", "Orthodox"], "e": "Evangelisch-lutherisch seit der Reformation 1543."},
+{"id": "K049", "c": "K", "d": 2, "q": "Welchen Baustil hat St. Katharinen?", "a": ["Spätgotische Hallenkirche", "Romanische Basilika", "Barocker Zentralbau", "Klassizistischer Tempel"], "e": "Eine spätgotische Hallenkirche."},
+{"id": "K050", "c": "K", "d": 3, "q": "Wann wurde St. Katharinen erstmals namentlich erwähnt?", "a": ["1248", "1048", "1448", "1648"], "e": "1248."},
+{"id": "K051", "c": "K", "d": 3, "q": "Wie heißt die neue Orgel von St. Katharinen?", "a": ["Friedensorgel", "Kaiserorgel", "Hanseorgel", "Remarque-Orgel"], "e": "Die Friedensorgel, erster Bauabschnitt eingeweiht 2023."},
+{"id": "K052", "c": "K", "d": 3, "q": "Wer baut die Friedensorgel von St. Katharinen?", "a": ["Metzler Orgelbau aus der Schweiz", "Klais aus Bonn", "Kuhn aus der Schweiz", "Rieger aus Österreich"], "e": "Metzler aus Dietikon."},
+{"id": "K053", "c": "K", "d": 3, "q": "Wohin wurde die alte Orgel von St. Katharinen 2022 verkauft?", "a": ["Nach Litauen", "Nach Japan", "Nach Brasilien", "Nach Kanada"], "e": "Die Ott-Orgel ging nach Litauen."},
+{"id": "K054", "c": "K", "d": 3, "q": "Wofür diente St. Katharinen ab 1673?", "a": ["Als Hofkirche der evangelischen Fürstbischöfe", "Als Gefängnis", "Als Lagerhaus", "Als Rathaus"], "e": "Das Schloss lag gleich nebenan."},
+{"id": "K055", "c": "K", "d": 3, "q": "Von wem stammen die vier Glocken von St. Katharinen (1955)?", "a": ["Bochumer Verein", "Glockengießerei Petit & Edelbrock", "Glockengießerei Bachert", "Glockengießerei Rincker"], "e": "Gussstahlglocken vom Bochumer Verein."},
+{"id": "K056", "c": "K", "d": 3, "q": "Wann wurde St. Katharinen nach den Kriegsschäden wieder eingeweiht?", "a": ["1950", "1946", "1960", "1975"], "e": "1950."},
+{"id": "S001", "c": "S", "d": 1, "q": "Wie heißt der Dom in Osnabrück?", "a": ["Dom St. Peter", "Dom St. Paul", "Dom St. Marien", "Dom St. Martin"], "e": "Der Dom ist dem heiligen Petrus geweiht."},
+{"id": "S002", "c": "S", "d": 2, "q": "Welche Nebenpatrone hat der Osnabrücker Dom?", "a": ["Crispin und Crispinian", "Kosmas und Damian", "Peter und Paul", "Kilian und Bonifatius"], "e": "Die beiden Märtyrer werden in Osnabrück besonders verehrt."},
+{"id": "S003", "c": "S", "d": 3, "q": "Wann wurde das Langhaus des Doms gebaut?", "a": ["1218 bis 1272", "1018 bis 1072", "1418 bis 1472", "1618 bis 1672"], "e": "Das Langhaus entstand im 13. Jahrhundert."},
+{"id": "S004", "c": "S", "d": 2, "q": "Was fällt an den Türmen des Doms auf?", "a": ["Sie sind unterschiedlich groß", "Sie sind aus Holz", "Sie sind golden", "Es gibt fünf davon"], "e": "Der Südturm ist deutlich größer als der Nordturm."},
+{"id": "S005", "c": "S", "d": 3, "q": "Aus welchem Material ist das Taufbecken im Dom (um 1225)?", "a": ["Bronze", "Marmor", "Holz", "Gold"], "e": "Ein bronzenes Taufbecken aus dem 13. Jahrhundert."},
+{"id": "S006", "c": "S", "d": 3, "q": "Wie hoch ist der Corpus des Triumphkreuzes im Dom?", "a": ["3,85 Meter", "85 Zentimeter", "1,85 Meter", "8,5 Meter"], "e": "Das Eichenholzkreuz stammt von etwa 1230."},
+{"id": "S007", "c": "S", "d": 3, "q": "Welchen Stil hat die Kanzel im Dom (1752)?", "a": ["Rokoko", "Gotik", "Romanik", "Bauhaus"], "e": "Eine Rokokokanzel aus Kunstmarmor."},
+{"id": "S008", "c": "S", "d": 3, "q": "Wie viele Register hat die Hauptorgel des Doms (2003)?", "a": ["53", "13", "103", "203"], "e": "Gebaut von Orgelbau Kuhn."},
+{"id": "S009", "c": "S", "d": 2, "q": "Was steht heute seitlich des Doms, nachdem es 1944 vom Südturm stürzte?", "a": ["Das Osnabrücker Rad", "Eine Glocke", "Eine Kaiserstatue", "Ein Wetterhahn"], "e": "Das Rad ist auch das Stadtwappen."},
+{"id": "S010", "c": "S", "d": 3, "q": "Wofür diente der Kreuzgang des Doms im Zweiten Weltkrieg?", "a": ["Als Luftschutzbunker", "Als Lazarett", "Als Pferdestall", "Als Gefängnis"], "e": "Er schützte Menschen bei Luftangriffen."},
+{"id": "S011", "c": "S", "d": 3, "q": "Warum braucht der Dom keine Strebebögen?", "a": ["Die Gewölbe sind so hoch wie die Pfeiler", "Er ist aus Holz", "Er hat ein Flachdach", "Er steht auf Felsen"], "e": "Eine Besonderheit der Konstruktion."},
+{"id": "S012", "c": "S", "d": 2, "q": "Was zeigt das Osnabrücker Stadtwappen?", "a": ["Ein schwarzes, sechsspeichiges Rad auf Silber", "Einen roten Löwen", "Einen goldenen Schlüssel", "Eine Brücke über die Hase"], "e": "Das Osnabrücker Rad."},
+{"id": "S013", "c": "S", "d": 2, "q": "Was sind die Stadtfarben Osnabrücks?", "a": ["Schwarz und Silber", "Lila und Weiß", "Rot und Gelb", "Blau und Weiß"], "e": "Schwarz-Silber wie das Wappen – Lila-Weiß ist der VfL."},
+{"id": "S014", "c": "S", "d": 2, "q": "Welche Dachform hat das Rathaus?", "a": ["Ein hohes Walmdach mit sechs Türmchen", "Ein Kuppeldach", "Ein Flachdach", "Ein Zwiebeldach"], "e": "Das Walmdach ist rund 18 Meter hoch."},
+{"id": "S015", "c": "S", "d": 3, "q": "Welches Jahr zeigt das Stadtmodell im Rathaus?", "a": ["1633", "1171", "1848", "1945"], "e": "Ein Modell der Stadt im Jahr 1633."},
+{"id": "S016", "c": "S", "d": 2, "q": "Seit wann hat das Rathaus seine große Freitreppe?", "a": ["1846", "1512", "1648", "1948"], "e": "Vorher gab es eine einziehbare Holztreppe."},
+{"id": "S017", "c": "S", "d": 2, "q": "Seit wann ist die Durchfahrt des Heger Tors Fußgängerzone?", "a": ["1957", "1817", "1907", "2007"], "e": "Seit 1957 fahren keine Autos mehr durch."},
+{"id": "S018", "c": "S", "d": 2, "q": "Was liegt direkt hinter dem Heger Tor?", "a": ["Ein Altstadtviertel mit vielen Kneipen und Restaurants", "Der Hauptbahnhof", "Der Zoo", "Der Hafen"], "e": "Das Heger-Tor-Viertel ist beliebt zum Ausgehen."},
+{"id": "S019", "c": "S", "d": 3, "q": "Woraus bestand die Kunstinstallation „Public Square“ am Heger Tor 2015?", "a": ["Aus Haushaltsgeräten und Möbeln", "Aus Eis", "Aus Lego", "Aus Fahrrädern"], "e": "Gestaltet von Michael Johansson."},
+{"id": "S020", "c": "S", "d": 1, "q": "Welcher Architekt entwarf das Felix-Nussbaum-Haus?", "a": ["Daniel Libeskind", "Zaha Hadid", "Frank Gehry", "Norman Foster"], "e": "Libeskind entwarf auch das Jüdische Museum Berlin."},
+{"id": "S021", "c": "S", "d": 2, "q": "In welchem Jahr wurde das Felix-Nussbaum-Haus eröffnet?", "a": ["1998", "1978", "2008", "1988"], "e": "Am 16. Juli 1998."},
+{"id": "S022", "c": "S", "d": 2, "q": "Was hat das Felix-Nussbaum-Haus Besonderes?", "a": ["Die weltweit größte Sammlung von Nussbaum-Werken", "Das größte Aquarium Norddeutschlands", "Einen Raketenstartplatz", "Ein Planetarium"], "e": "Über 200 Werke des Malers."},
+{"id": "S023", "c": "S", "d": 3, "q": "Welches späte Nussbaum-Gemälde von 1944 befindet sich im Felix-Nussbaum-Haus?", "a": ["Triumph des Todes", "Der Schrei", "Guernica", "Die Nachtwache"], "e": "Eines seiner letzten Bilder."},
+{"id": "S024", "c": "S", "d": 2, "q": "In welchem Gebäude ist die Kunsthalle Osnabrück untergebracht?", "a": ["In der ehemaligen Dominikanerkirche", "Im Schloss", "Im Bahnhof", "In einer alten Fabrikhalle am Hafen"], "e": "Eine Kunsthalle in einer Kirche."},
+{"id": "S025", "c": "S", "d": 2, "q": "Welches historische Gebäude gehört zum Museumsquartier am Heger Tor?", "a": ["Akzisehaus", "Ledenhof", "Bucksturm", "Iduna-Hochhaus"], "e": "Das Akzisehaus war früher ein Zollhaus."},
+{"id": "S026", "c": "S", "d": 2, "q": "Wo liegt das Museum Industriekultur?", "a": ["Am Piesberg (Haseschacht)", "Im Schloss", "Am Hauptbahnhof", "In der Altstadt"], "e": "Im Haseschachtgebäude am Piesberg."},
+{"id": "S027", "c": "S", "d": 3, "q": "In welcher Tiefe kann man am Museum Industriekultur einen Stollen begehen?", "a": ["30 Meter", "3 Meter", "300 Meter", "1.000 Meter"], "e": "Den Hasestollen auf 280 Metern Länge."},
+{"id": "S028", "c": "S", "d": 2, "q": "Welches Museum liegt direkt neben dem Zoo?", "a": ["Museum am Schölerberg", "Kulturgeschichtliches Museum", "Kunsthalle", "Domschatzkammer"], "e": "Ein Natur- und Umweltmuseum."},
+{"id": "S029", "c": "S", "d": 2, "q": "Wann wurde das Erich Maria Remarque-Friedenszentrum eröffnet?", "a": ["1996", "1966", "1986", "2006"], "e": "1996 in der Altstadt."},
+{"id": "S030", "c": "S", "d": 3, "q": "Seit wann vergibt Osnabrück den Erich-Maria-Remarque-Friedenspreis?", "a": ["1991", "1971", "2001", "1951"], "e": "Seit 1991."},
+{"id": "S031", "c": "S", "d": 2, "q": "In welchem Stil ist das Theater am Domhof gebaut?", "a": ["Jugendstil", "Barock", "Gotik", "Brutalismus"], "e": "Ein Jugendstilbau von 1909."},
+{"id": "S032", "c": "S", "d": 2, "q": "Welche Kirche steht am Markt direkt neben dem Rathaus?", "a": ["St. Marien", "St. Katharinen", "St. Johann", "Dom St. Peter"], "e": "Die Marienkirche ist die Marktkirche."},
+{"id": "S033", "c": "S", "d": 2, "q": "In welcher Kirche ist Justus Möser begraben?", "a": ["St. Marien", "Dom St. Peter", "St. Katharinen", "St. Johann"], "e": "In der Marienkirche."},
+{"id": "S034", "c": "S", "d": 2, "q": "Wofür wurde der Bucksturm früher unter anderem genutzt?", "a": ["Als Gefängnis", "Als Glockenturm", "Als Leuchtturm", "Als Wasserturm"], "e": "Er diente als Gefängnis, auch für als „Hexen“ verfolgte Frauen."},
+{"id": "S035", "c": "S", "d": 2, "q": "Was ist der „Bürgergehorsam“?", "a": ["Ein Turm der alten Stadtbefestigung", "Ein Gesetzbuch", "Ein Brunnen", "Ein Volksfest"], "e": "Ein erhaltener Wehrturm."},
+{"id": "S036", "c": "S", "d": 2, "q": "Wofür ist Osnabrück als „Hauptstadt der Steinwerke“ bekannt?", "a": ["Für rund 150 mittelalterliche Steinhäuser", "Für seine Steinbrüche", "Für Grabsteine", "Für Pflastersteine"], "e": "Steinwerke sind mittelalterliche Speicher- und Wohnbauten aus Stein."},
+{"id": "S037", "c": "S", "d": 3, "q": "Wie viele Steinwerke gibt es in Osnabrück etwa?", "a": ["Rund 150", "Rund 15", "Rund 1.500", "Rund 50"], "e": "Rund 150 – so viele wie kaum anderswo."},
+{"id": "S038", "c": "S", "d": 2, "q": "Welches bekannte Gebäude nahe dem Schloss ist ein mittelalterliches Steinwerk mit Renaissance-Anbau?", "a": ["Ledenhof", "Iduna-Hochhaus", "Akzisehaus", "Haus Tenge"], "e": "Der Ledenhof ist ein Wahrzeichen der Altstadt."},
+{"id": "S039", "c": "S", "d": 2, "q": "Aus welchem Jahr stammt das Hotel Walhalla in der Altstadt?", "a": ["1690", "1890", "1990", "1490"], "e": "Ein Fachwerkhaus von 1690."},
+{"id": "S040", "c": "S", "d": 3, "q": "Wann wurde das Haus Tenge gebaut?", "a": ["1813/14", "1613/14", "1913/14", "1713/14"], "e": "Ein klassizistischer Bau."},
+{"id": "S041", "c": "S", "d": 2, "q": "Wie viele Stockwerke hat das Iduna-Hochhaus?", "a": ["20", "10", "40", "60"], "e": "20 Stockwerke."},
+{"id": "S042", "c": "S", "d": 2, "q": "Welcher Brunnen steht in Osnabrück?", "a": ["Haarmannsbrunnen", "Neptunbrunnen", "Gänseliesel", "Manneken Pis"], "e": "Der Haarmannsbrunnen ist einer der bekanntesten Brunnen der Stadt."},
+{"id": "S043", "c": "S", "d": 3, "q": "An wen erinnert das Ebert-Erzberger-Rathenau-Mahnmal?", "a": ["An Politiker der Weimarer Republik", "An Hansekaufleute", "An Fußballer", "An Bischöfe"], "e": "An Friedrich Ebert, Matthias Erzberger und Walther Rathenau."},
+{"id": "S044", "c": "S", "d": 1, "q": "Wie heißt das große Osnabrücker Stadtfest im Mai?", "a": ["Maiwoche", "Maifest am Dom", "Frühlingsdom", "Hasefest"], "e": "Die Maiwoche lockt Hunderttausende in die Innenstadt."},
+{"id": "S045", "c": "S", "d": 2, "q": "Seit wann gibt es die Osnabrücker Maiwoche?", "a": ["1973", "1953", "1993", "2003"], "e": "Die erste Maiwoche wurde 1973 eröffnet."},
+{"id": "S046", "c": "S", "d": 2, "q": "Wie viele Besucher kommen bis zu zur Maiwoche?", "a": ["850.000", "8.500", "85.000", "8,5 Millionen"], "e": "Bis zu 850.000 Menschen."},
+{"id": "S047", "c": "S", "d": 2, "q": "Nach welchem Prinzip funktioniert die Maiwoche?", "a": ["Umsonst und draußen", "Nur mit Ticket", "Nur für Studierende", "Nur am Wochenende"], "e": "Kostenlose Konzerte auf mehreren Bühnen."},
+{"id": "S048", "c": "S", "d": 3, "q": "Welche Band spielt traditionell auf der Marktplatz-Bühne der Maiwoche?", "a": ["Blues Company", "Fury in the Slaughterhouse", "Scorpions", "H-Blockx"], "e": "Die Osnabrücker Blues Company."},
+{"id": "S049", "c": "S", "d": 3, "q": "Was war die Maiwoche ursprünglich als Idee?", "a": ["Ein „Norddeutsches Oktoberfest“", "Ein Uni-Fest", "Ein Friedensgottesdienst", "Ein Fußballturnier"], "e": "Angelehnt an die Maibock-Tradition."},
+{"id": "S050", "c": "S", "d": 3, "q": "Wer bekommt beim Fassanstich der Maiwoche den ersten Schluck?", "a": ["Gambrinus", "Der Oberbürgermeister", "Der VfL-Kapitän", "Das jüngste Kind"], "e": "Der sagenhafte Bierkönig Gambrinus."},
+{"id": "S051", "c": "S", "d": 2, "q": "Welches Fahrgeschäft steht jedes Jahr vor dem Dom bei der Maiwoche?", "a": ["Ein Kettenkarussell", "Ein Riesenrad", "Eine Achterbahn", "Ein Autoscooter"], "e": "Das Kettenkarussell gehört einfach dazu."},
+{"id": "S052", "c": "S", "d": 3, "q": "Welche Band trat 1998 auf dem Kamp bei der Maiwoche auf?", "a": ["H-Blockx", "Guano Apes", "Die Toten Hosen", "Tokio Hotel"], "e": "Die Crossover-Band aus Münster."},
+{"id": "S053", "c": "S", "d": 2, "q": "Was passierte mit der Maiwoche 2020 und 2021?", "a": ["Sie fiel wegen Corona aus", "Sie fand im Stadion statt", "Sie dauerte einen Monat", "Sie fand online statt"], "e": "Wegen der Pandemie wurde sie abgesagt."},
+{"id": "S054", "c": "S", "d": 2, "q": "Wie heißt der Osnabrücker Karnevalsumzug?", "a": ["Ossensamstag", "Rosenmontag", "Hasenfastnacht", "Domkarneval"], "e": "Der Ossensamstag – mit rund 100.000 Besuchern."},
+{"id": "S055", "c": "S", "d": 2, "q": "Wie viele Besucher kommen etwa zum Ossensamstag?", "a": ["100.000", "10.000", "1.000", "1 Million"], "e": "Rund 100.000 Menschen."},
+{"id": "S056", "c": "S", "d": 1, "q": "Wer reitet beim Osnabrücker Steckenpferdreiten zum Rathaus?", "a": ["Kinder der vierten Klassen", "Studierende", "Der Stadtrat", "Die VfL-Mannschaft"], "e": "Alle Viertklässler sind eingeladen."},
+{"id": "S057", "c": "S", "d": 2, "q": "Was bekommen die Kinder beim Steckenpferdreiten auf der Rathaustreppe?", "a": ["Süße Brezeln", "Ein Eis", "Eine Medaille", "Ein Steckenpferd"], "e": "Süße Brezeln."},
+{"id": "S058", "c": "S", "d": 2, "q": "Seit wann findet das Steckenpferdreiten jährlich statt?", "a": ["1953", "1648", "1898", "1999"], "e": "Seit 1953 jährlich um den 25. Oktober."},
+{"id": "S059", "c": "S", "d": 3, "q": "Wann fand das erste Osnabrücker Friedensfest mit Steckenpferden statt?", "a": ["1948", "1848", "1918", "1968"], "e": "1948 zur 300-Jahr-Feier."},
+{"id": "S060", "c": "S", "d": 3, "q": "Aus welcher Stadt stammt die Legende hinter dem Steckenpferdreiten?", "a": ["Nürnberg", "Münster", "Wien", "Augsburg"], "e": "Eine Nürnberger Legende von 1650."},
+{"id": "S061", "c": "S", "d": 3, "q": "Welcher Kulturhistoriker machte das Steckenpferdreiten zur Osnabrücker Tradition?", "a": ["Ludwig Bäte", "Justus Möser", "Erich Maria Remarque", "Hermann Bonnus"], "e": "Ludwig Bäte."},
+{"id": "S062", "c": "S", "d": 3, "q": "Wer durfte anfangs beim Steckenpferdreiten mitmachen?", "a": ["Nur Jungen", "Nur Mädchen", "Nur Erwachsene", "Nur Ratsmitglieder"], "e": "Seit Mitte der 1970er sind alle Viertklässler dabei."},
+{"id": "S063", "c": "S", "d": 2, "q": "Welches Festival für Medienkunst findet jeden April in Osnabrück statt?", "a": ["European Media Art Festival", "Berlinale", "Ars Electronica", "re:publica"], "e": "Das EMAF."},
+{"id": "S064", "c": "S", "d": 2, "q": "Musik welcher Region steht beim Morgenland Festival im Mittelpunkt?", "a": ["Naher Osten", "Skandinavien", "Südamerika", "Ostasien"], "e": "Das Festival findet im September statt."},
+{"id": "S065", "c": "S", "d": 3, "q": "Seit wann gibt es das Schlossgarten Open Air?", "a": ["2015", "1995", "2005", "2022"], "e": "Seit 2015."},
+{"id": "S066", "c": "S", "d": 2, "q": "Was gilt laut Wikipedia als erste Diskothek Deutschlands (1959–1969)?", "a": ["Der Ocambo-Club in Osnabrück", "Das Berghain", "Der Star-Club Hamburg", "Das P1 München"], "e": "Der Ocambo-Club."},
+{"id": "S067", "c": "S", "d": 1, "q": "In welchem Stadtteil liegt der Zoo Osnabrück?", "a": ["Schölerberg", "Weststadt", "Schinkel", "Haste"], "e": "Am Hang des Schölerbergs."},
+{"id": "S068", "c": "S", "d": 2, "q": "Welchen Spitznamen hat der Zoo Osnabrück?", "a": ["Waldzoo", "Hasezoo", "Bergzoo", "Friedenszoo"], "e": "Er liegt mitten im Wald."},
+{"id": "S069", "c": "S", "d": 2, "q": "Wann wurde der Zoo als „Heimattiergarten“ eröffnet?", "a": ["1936", "1906", "1966", "1986"], "e": "Am 26. Juli 1936."},
+{"id": "S070", "c": "S", "d": 3, "q": "Wie groß ist der Zoo Osnabrück?", "a": ["23,5 Hektar", "2,35 Hektar", "235 Hektar", "1 Hektar"], "e": "23,5 Hektar."},
+{"id": "S071", "c": "S", "d": 2, "q": "Wie viele Tiere lebten Ende 2023 etwa im Zoo?", "a": ["Über 3.000", "Rund 300", "Über 30.000", "Rund 50"], "e": "3.186 Tiere aus 299 Arten."},
+{"id": "S072", "c": "S", "d": 2, "q": "Wie viele Besucher hatte der Zoo 2022?", "a": ["Über eine Million", "Rund 10.000", "Rund 100.000", "Über zehn Millionen"], "e": "Über eine Million Besucher."},
+{"id": "S073", "c": "S", "d": 2, "q": "Wie heißt die Afrika-Welt mit Schimpansen und Baumhausdorf im Zoo?", "a": ["Takamanda", "Serengeti", "Kalahari", "Sansibar"], "e": "Takamanda, eröffnet 2010."},
+{"id": "S074", "c": "S", "d": 2, "q": "Wie heißt die Taiga-Themenwelt mit Bären, Luchsen und Vielfraßen?", "a": ["Kajanaland", "Lappland", "Sibirien-Pfad", "Nordland"], "e": "Kajanaland, eröffnet 2011."},
+{"id": "S075", "c": "S", "d": 2, "q": "Wie heißt die Nordamerika-Welt mit Bisons und Wölfen?", "a": ["Manitoba", "Alaska", "Yukon", "Yellowstone"], "e": "Manitoba, eröffnet 2018."},
+{"id": "S076", "c": "S", "d": 2, "q": "Welche Tiere kann man im „Unterirdischen Zoo“ sehen?", "a": ["Nacktmulle und Präriehunde", "Eisbären und Robben", "Löwen und Tiger", "Haie und Rochen"], "e": "Dazu Hamster und eine Fledermausgrotte."},
+{"id": "S077", "c": "S", "d": 2, "q": "Wie hieß der berühmte Orang-Utan des Osnabrücker Zoos?", "a": ["Buschi", "Bobo", "Bimbo", "Banjo"], "e": "Buschi wurde 1971 geboren."},
+{"id": "S078", "c": "S", "d": 3, "q": "Wo wurde Orang-Utan Buschi als Baby aufgezogen?", "a": ["Im Kinderhospital", "Im Rathaus", "Im Schloss", "Im Theater"], "e": "Seine Mutter hatte ihn nicht angenommen."},
+{"id": "S079", "c": "S", "d": 3, "q": "Für welche Affenart hat der Zoo seit 2015 die größte Zuchtgruppe im Europäischen Erhaltungszuchtprogramm?", "a": ["Drills", "Gorillas", "Bonobos", "Gibbons"], "e": "Drills sind stark bedroht."},
+{"id": "S080", "c": "S", "d": 3, "q": "Wie heißt die Wasserwelt mit Seelöwen und Pinguinen (2022)?", "a": ["Mariasiel", "Ozeanium", "Nordsee-Kap", "Hasebucht"], "e": "Wasserwelten Mariasiel."},
+{"id": "S081", "c": "S", "d": 2, "q": "Welche Tiere leben in der Afrika-Anlage Samburu?", "a": ["Giraffen und Strauße", "Pinguine und Robben", "Eisbären und Wölfe", "Tiger und Orang-Utans"], "e": "Dazu Elenantilopen und Impalas."},
+{"id": "S082", "c": "S", "d": 3, "q": "Welchem Tempel ist die Asien-Anlage mit Orang-Utans und Tigern nachempfunden?", "a": ["Angkor Wat", "Taj Mahal", "Borobudur", "Verbotene Stadt"], "e": "Eine Tempellandschaft im Angkor-Wat-Stil."},
+{"id": "S083", "c": "S", "d": 2, "q": "Wo liegt der Botanische Garten der Universität?", "a": ["Westerberg", "Schölerberg", "Piesberg", "Altstadt"], "e": "Auf dem Westerberg."},
+{"id": "S084", "c": "S", "d": 2, "q": "Wann isst man in Osnabrück traditionell Grünkohl?", "a": ["Von November bis Februar", "Im Sommer", "Nur an Ostern", "Ganzjährig"], "e": "Mit Kasseler, Kohlwurst, Pinkel und Bratkartoffeln."},
+{"id": "S085", "c": "S", "d": 3, "q": "Was ist Osnabrücker „Wurstebrot“?", "a": ["Eine Blut-Roggen-Wurst", "Ein belegtes Brötchen", "Eine Brotsorte mit Wurstgeschmack", "Ein Hotdog"], "e": "Traditionell zur Schlachtezeit im Herbst."},
+{"id": "S086", "c": "S", "d": 3, "q": "Was ist am Ramankeneintopf umstritten?", "a": ["Die Hauptzutat", "Die Farbe", "Der Name des Erfinders", "Ob man ihn warm isst"], "e": "Steckrübe, Kochbirne oder Bohne – darüber wird gestritten."},
+{"id": "S087", "c": "S", "d": 2, "q": "Welches Brot soll um 1450 in Osnabrück für Arme gebacken worden sein?", "a": ["Pumpernickel", "Baguette", "Brezel", "Ciabatta"], "e": "So erzählt es eine Legende („bonum paniculum“)."},
+{"id": "S088", "c": "S", "d": 3, "q": "Welches Lockerungsmittel kommt in Osnabrücker Springbrötchen?", "a": ["Hirschhornsalz", "Hefe", "Backpulver", "Sauerteig"], "e": "Daher die aufgesprungene Oberfläche."},
+{"id": "S089", "c": "S", "d": 3, "q": "Wann isst man Hedeweggen besonders gern?", "a": ["In der Karnevalszeit", "An Weihnachten", "An Ostern", "Zur Maiwoche"], "e": "Ein Rosinengebäck mit Zitronat."},
+{"id": "S090", "c": "S", "d": 2, "q": "Welche Apfelsorte ist nach Osnabrück benannt?", "a": ["Osnabrücker Renette", "Osnabrücker Elstar", "Hase-Boskop", "Dom-Gala"], "e": "Die Osnabrücker Renette."},
+{"id": "S091", "c": "S", "d": 3, "q": "Welches Osnabrücker Restaurant hatte bis zur Schließung 2018 drei Michelin-Sterne?", "a": ["la vie", "Kesselhaus", "Friedrich", "iko"], "e": "Das „la vie“ war jahrelang eines der besten Restaurants Deutschlands."},
+{"id": "S092", "c": "S", "d": 2, "q": "Welche Hausbrauerei in der Hasestraße braut eigenes Osnabrücker Bier?", "a": ["Rampendahl", "Holling", "Walhalla", "Gambrinus"], "e": "Die Rampendahl-Brauerei."},
+{"id": "S093", "c": "S", "d": 2, "q": "Wie heißt die große Tageszeitung in Osnabrück?", "a": ["Neue Osnabrücker Zeitung", "Westfälische Nachrichten", "Hasepost Tageblatt", "Weser-Kurier"], "e": "Kurz: NOZ."},
+{"id": "S094", "c": "S", "d": 2, "q": "Welches Online-Lokalmedium gibt es seit 2013 in Osnabrück?", "a": ["Hasepost", "Domblatt", "Piesberg-Post", "Friedensbote"], "e": "Die Hasepost."},
+{"id": "S095", "c": "S", "d": 3, "q": "Wie heißt der Osnabrücker Bürgerrundfunk?", "a": ["osradio 104,8", "Radio Hase", "Friedensfunk", "Radio Domhof"], "e": "Der Bürgerfunk sendet auf 104,8."},
+{"id": "S096", "c": "S", "d": 3, "q": "Welchen ungewöhnlichen Job hat Osnabrück laut Wikipedia wohl als einzige deutsche Stadt?", "a": ["Einen Siebenschläfer-Fänger", "Einen Hofnarren", "Einen Nachtwächter mit Hellebarde", "Einen Stadtfalkner"], "e": "Kein Witz!"},
+{"id": "S097", "c": "S", "d": 2, "q": "Was ergab eine Stern-Umfrage 2003 über Osnabrück?", "a": ["Hier leben die zufriedensten Deutschen", "Hier regnet es am meisten", "Hier gibt es die meisten Kneipen", "Hier wohnen die meisten Studierenden"], "e": "Osnabrück – Stadt der Zufriedenen."},
+{"id": "S098", "c": "S", "d": 3, "q": "Wo steht das Lyra-Denkmal?", "a": ["Im Schlossgarten", "Am Hauptbahnhof", "Auf dem Piesberg", "Vor dem Theater"], "e": "Es steht unter Denkmalschutz."},
+{"id": "O001", "c": "O", "d": 1, "q": "In welchem Bundesland liegt Osnabrück?", "a": ["Niedersachsen", "Nordrhein-Westfalen", "Bremen", "Hessen"], "e": "Osnabrück liegt in Niedersachsen, direkt an der Grenze zu NRW."},
+{"id": "O002", "c": "O", "d": 1, "q": "Welcher Fluss fließt durch Osnabrück?", "a": ["Hase", "Ems", "Weser", "Lippe"], "e": "Die Hase fließt mitten durch die Altstadt."},
+{"id": "O003", "c": "O", "d": 3, "q": "Wie lang ist die Hase?", "a": ["Rund 170 km", "Rund 17 km", "Rund 470 km", "Rund 70 km"], "e": "169,6 Kilometer."},
+{"id": "O004", "c": "O", "d": 2, "q": "In welchen Fluss mündet die Hase?", "a": ["In die Ems bei Meppen", "In die Weser bei Minden", "In den Rhein bei Wesel", "In die Elbe bei Hamburg"], "e": "Bei Meppen fließt sie in die Ems."},
+{"id": "O005", "c": "O", "d": 3, "q": "Was passiert mit der Hase bei Gesmold (Melle)?", "a": ["Sie teilt sich in Hase und Else (Bifurkation)", "Sie fließt unterirdisch weiter", "Sie bildet einen Wasserfall", "Sie wird zum Kanal"], "e": "Ein Teil fließt als Else Richtung Weser."},
+{"id": "O006", "c": "O", "d": 3, "q": "Wie viel Wasser der Hase fließt bei der Bifurkation als Else ab?", "a": ["Etwa ein Drittel", "Fast alles", "Etwa ein Zehntel", "Genau die Hälfte"], "e": "Zwei Drittel bleiben in der Hase."},
+{"id": "O007", "c": "O", "d": 3, "q": "Woher kommt der Name „Hase“ laut Wikipedia?", "a": ["Von einem germanischen Wort für „grau“", "Vom Tier Hase", "Von einem Bischof namens Hase", "Vom lateinischen Wort für Haus"], "e": "Mit dem Tier hat der Name nichts zu tun."},
+{"id": "O008", "c": "O", "d": 3, "q": "Wo entspringt die Hase?", "a": ["Im Teutoburger Wald", "Im Harz", "Im Wiehengebirge", "Im Sauerland"], "e": "Die Quelle liegt im Puschkental bei Wellingholzhausen."},
+{"id": "O009", "c": "O", "d": 3, "q": "Wann wird die Hase erstmals erwähnt?", "a": ["763", "1063", "1363", "163"], "e": "763 – noch vor der Bistumsgründung."},
+{"id": "O010", "c": "O", "d": 3, "q": "Welcher Stausee hilft bei Hochwasser der Hase?", "a": ["Alfsee", "Dümmer", "Steinhuder Meer", "Attersee"], "e": "Der Alfsee wurde ab 1972 angelegt."},
+{"id": "O011", "c": "O", "d": 3, "q": "Wie lange braucht ein Wassertropfen etwa für die ganze Länge der Hase?", "a": ["Etwa sechs Tage", "Etwa sechs Stunden", "Etwa sechs Wochen", "Etwa sechzig Minuten"], "e": "Die Hase hat nur wenig Gefälle."},
+{"id": "O012", "c": "O", "d": 2, "q": "Was ist der höchste Punkt Osnabrücks?", "a": ["Der Piesberg", "Der Westerberg", "Der Schölerberg", "Der Gertrudenberg"], "e": "188 Meter hoch."},
+{"id": "O013", "c": "O", "d": 2, "q": "Wie hoch ist der Piesberg?", "a": ["188 Meter", "88 Meter", "388 Meter", "888 Meter"], "e": "188 m über Normalhöhennull."},
+{"id": "O014", "c": "O", "d": 3, "q": "Wo liegt der tiefste Punkt Osnabrücks?", "a": ["An der Hase in Pye", "Am Hafen", "Am Neumarkt", "Am Rubbenbruchsee"], "e": "Etwa 54 Meter über NHN."},
+{"id": "O015", "c": "O", "d": 2, "q": "Wie groß ist die Fläche Osnabrücks etwa?", "a": ["Rund 120 km²", "Rund 12 km²", "Rund 1.200 km²", "Rund 50 km²"], "e": "119,8 Quadratkilometer."},
+{"id": "O016", "c": "O", "d": 1, "q": "Wie viele Einwohner hat Osnabrück ungefähr?", "a": ["Rund 165.000", "Rund 65.000", "Rund 365.000", "Rund 1 Million"], "e": "Je nach Zählung 165.000 bis 167.000."},
+{"id": "O017", "c": "O", "d": 2, "q": "Die wievielte größte Stadt Niedersachsens ist Osnabrück?", "a": ["Die viertgrößte", "Die größte", "Die zweitgrößte", "Die zehntgrößte"], "e": "Nach Hannover, Braunschweig und Oldenburg."},
+{"id": "O018", "c": "O", "d": 2, "q": "Welche Stadt in Niedersachsen ist etwas größer als Osnabrück?", "a": ["Oldenburg", "Göttingen", "Wolfsburg", "Hildesheim"], "e": "Oldenburg liegt knapp vor Osnabrück."},
+{"id": "O019", "c": "O", "d": 2, "q": "Wie viele Stadtteile hat Osnabrück?", "a": ["23", "9", "43", "63"], "e": "23 Stadtteile."},
+{"id": "O020", "c": "O", "d": 2, "q": "Was ist Osnabrück als einzige deutsche Großstadt?", "a": ["Großstadt mitten in einem Naturpark", "Großstadt ohne Bahnhof", "Großstadt auf einer Insel", "Großstadt ohne Fluss"], "e": "Sie liegt im Natur- und Geopark TERRA.vita."},
+{"id": "O021", "c": "O", "d": 2, "q": "Wie heißt der Naturpark, in dem Osnabrück liegt?", "a": ["TERRA.vita", "Teuto-Natur", "Hasetal", "Westfalenpark"], "e": "Natur- und Geopark TERRA.vita."},
+{"id": "O022", "c": "O", "d": 2, "q": "Zwischen welchen Höhenzügen liegt Osnabrück?", "a": ["Wiehengebirge und Teutoburger Wald", "Harz und Solling", "Eifel und Hunsrück", "Deister und Süntel"], "e": "Nördlich das Wiehengebirge, südlich der Teuto."},
+{"id": "O023", "c": "O", "d": 3, "q": "Welche Bäche und Flüsse münden in Osnabrück in die Hase?", "a": ["Nette, Düte und Belmer Bach", "Else, Werre und Bega", "Lippe, Ruhr und Emscher", "Ochtum, Wümme und Hunte"], "e": "Die Nebenflüsse der Hase im Stadtgebiet."},
+{"id": "O024", "c": "O", "d": 2, "q": "Womit verbindet der Stichkanal den Osnabrücker Hafen?", "a": ["Mit dem Mittellandkanal", "Mit dem Dortmund-Ems-Kanal", "Mit der Weser", "Mit dem Nord-Ostsee-Kanal"], "e": "Der Stichkanal ist 14,5 km lang."},
+{"id": "O025", "c": "O", "d": 3, "q": "Wie lang ist der Stichkanal Osnabrück?", "a": ["14,5 km", "1,45 km", "145 km", "45 km"], "e": "14,5 Kilometer."},
+{"id": "O026", "c": "O", "d": 3, "q": "Wie hoch ist die Jahresmitteltemperatur in Osnabrück etwa?", "a": ["9,4 °C", "4,9 °C", "14,9 °C", "19,4 °C"], "e": "Typisch gemäßigtes Klima."},
+{"id": "O027", "c": "O", "d": 3, "q": "Wie viel Niederschlag fällt in Osnabrück pro Jahr etwa?", "a": ["856 mm", "256 mm", "1.856 mm", "456 mm"], "e": "Rund 856 Millimeter."},
+{"id": "O028", "c": "O", "d": 3, "q": "Wie lang ist die Osnabrücker Stadtgrenze?", "a": ["79,5 km", "9,5 km", "179,5 km", "29,5 km"], "e": "79,5 Kilometer."},
+{"id": "O029", "c": "O", "d": 2, "q": "Welche Autobahnen kreuzen sich im Lotter Kreuz bei Osnabrück?", "a": ["A1 und A30", "A2 und A7", "A3 und A5", "A31 und A28"], "e": "Das Lotter Kreuz liegt westlich der Stadt."},
+{"id": "O030", "c": "O", "d": 2, "q": "Welche Bundesstraßen führen durch Osnabrück?", "a": ["B51 und B68", "B1 und B2", "B9 und B10", "B96 und B101"], "e": "B51 und B68."},
+{"id": "O031", "c": "O", "d": 1, "q": "Welches Kfz-Kennzeichen hat Osnabrück?", "a": ["OS", "OB", "OSN", "O"], "e": "OS – für Stadt und Landkreis."},
+{"id": "O032", "c": "O", "d": 2, "q": "Welche Telefonvorwahl hat Osnabrück?", "a": ["0541", "0511", "0251", "0421"], "e": "0541 – 0251 ist Münster."},
+{"id": "O033", "c": "O", "d": 2, "q": "Wie heißt der nächstgelegene Flughafen?", "a": ["Münster/Osnabrück (FMO)", "Hannover-Langenhagen", "Bremen", "Dortmund"], "e": "Der FMO liegt bei Greven."},
+{"id": "O034", "c": "O", "d": 2, "q": "Wie weit ist Münster ungefähr von Osnabrück entfernt?", "a": ["Rund 50 bis 60 km", "Rund 10 km", "Rund 150 km", "Rund 300 km"], "e": "Die beiden Friedensstädte sind Nachbarn."},
+{"id": "O035", "c": "O", "d": 3, "q": "Welche niederländische Stadt zählt zu den nächstgelegenen Oberzentren?", "a": ["Enschede", "Amsterdam", "Rotterdam", "Maastricht"], "e": "Enschede liegt nicht weit hinter der Grenze."},
+{"id": "O036", "c": "O", "d": 2, "q": "Welche Kohle wurde am Piesberg bis 1898 abgebaut?", "a": ["Anthrazit", "Braunkohle", "Holzkohle", "Torf"], "e": "Hochwertige Anthrazitkohle."},
+{"id": "O037", "c": "O", "d": 3, "q": "Warum wurde der Kohlebergbau am Piesberg 1898 eingestellt?", "a": ["Wegen starker Wasserzuflüsse", "Wegen eines Erdbebens", "Weil die Kohle zu teuer war", "Wegen eines Grubenbrands"], "e": "Das Wasser in den Stollen war nicht mehr zu beherrschen."},
+{"id": "O038", "c": "O", "d": 2, "q": "Welches Gestein wird am Piesberg abgebaut?", "a": ["Sandstein", "Granit", "Marmor", "Kalkstein"], "e": "Piesberger Sandstein aus dem Karbon."},
+{"id": "O039", "c": "O", "d": 3, "q": "Was war der Piesberg-Steinbruch zeitweise?", "a": ["Der größte Steinbruch Mitteleuropas", "Ein Goldbergwerk", "Ein Salzbergwerk", "Ein Kalibergwerk"], "e": "Bis 1958 wurde dort auch Kopfsteinpflaster von Hand gefertigt."},
+{"id": "O040", "c": "O", "d": 3, "q": "Wie alt sind die Gesteinsschichten des Piesbergs?", "a": ["Über 300 Millionen Jahre", "Rund 3.000 Jahre", "Rund 30 Millionen Jahre", "Rund 3 Milliarden Jahre"], "e": "Aus dem Karbon."},
+{"id": "O041", "c": "O", "d": 3, "q": "Was wurde von 1976 bis 2005 am Piesberg abgelagert?", "a": ["Müll", "Atommüll", "Kohle", "Schrott von Karmann"], "e": "Der südliche Steinbruch wurde als Deponie verfüllt."},
+{"id": "O042", "c": "O", "d": 2, "q": "Wie viele Windräder stehen heute auf dem Piesberg?", "a": ["Drei", "Eins", "Zehn", "Zwanzig"], "e": "Drei Anlagen."},
+{"id": "O043", "c": "O", "d": 3, "q": "Wie viele Stufen hat die Erdzeitaltertreppe am Piesberg?", "a": ["269", "69", "1.269", "169"], "e": "269 Stufen und 84 Höhenmeter."},
+{"id": "O044", "c": "O", "d": 3, "q": "Was kann man vom Aussichtspunkt „Nordblick“ bei guter Sicht sehen?", "a": ["Das Kernkraftwerk Emsland", "Den Kölner Dom", "Die Nordsee", "Den Brocken"], "e": "Rund 55 Kilometer weit."},
+{"id": "O045", "c": "O", "d": 3, "q": "Wie breit ist die Spur der Feldbahn am Piesberg?", "a": ["600 mm", "1.435 mm", "1.000 mm", "300 mm"], "e": "Eine klassische Feldbahn."},
+{"id": "O046", "c": "O", "d": 3, "q": "Seit wann ist der Piesberg Nationales Geotop?", "a": ["2019", "1999", "2009", "2023"], "e": "Seit 2019."},
+{"id": "O047", "c": "O", "d": 3, "q": "Welcher hohe Baum steht im Arboretum am Piesberg?", "a": ["Ein Riesenmammutbaum", "Ein Affenbrotbaum", "Eine Kokospalme", "Ein Ginkgo"], "e": "Rund 33,7 Meter hoch."},
+{"id": "O048", "c": "O", "d": 2, "q": "In welchem Stadtteil liegt der Hauptcampus am Botanischen Garten?", "a": ["Westerberg", "Haste", "Schinkel", "Atter"], "e": "Viele Uni- und Hochschulgebäude stehen am Westerberg."},
+{"id": "O049", "c": "O", "d": 2, "q": "In welchem Stadtteil hat die Hochschule ihre Agrar-Fakultät?", "a": ["Haste", "Eversburg", "Nahne", "Voxtrup"], "e": "Am Rande des Wiehengebirges."},
+{"id": "O050", "c": "O", "d": 2, "q": "In welchem Stadtteil liegt der Attersee?", "a": ["Atter", "Wüste", "Hafen", "Schölerberg"], "e": "Der Name verrät es."},
+{"id": "O051", "c": "O", "d": 2, "q": "In welchem Stadtteil liegen die Bootshäuser der Ruderer?", "a": ["Eversburg", "Kalkhügel", "Sutthausen", "Gartlage"], "e": "Am Stichkanal in Eversburg."},
+{"id": "O052", "c": "O", "d": 2, "q": "Welcher dieser Orte ist KEIN Osnabrücker Stadtteil?", "a": ["Belm", "Haste", "Voxtrup", "Sutthausen"], "e": "Belm ist eine eigene Nachbargemeinde."},
+{"id": "O053", "c": "O", "d": 2, "q": "Welcher dieser Orte ist eine Nachbargemeinde und KEIN Stadtteil?", "a": ["Bissendorf", "Nahne", "Pye", "Hellern"], "e": "Bissendorf liegt östlich der Stadt."},
+{"id": "O054", "c": "O", "d": 2, "q": "Welche Nachbargemeinde grenzt im Norden an Osnabrück?", "a": ["Wallenhorst", "Dodesheide", "Gretesch", "Lüstringen"], "e": "Wallenhorst grenzt im Norden an Osnabrück."},
+{"id": "O055", "c": "O", "d": 2, "q": "In welchem Bundesland liegt die Nachbargemeinde Lotte?", "a": ["Nordrhein-Westfalen", "Niedersachsen", "Hessen", "Bremen"], "e": "Osnabrück grenzt direkt an NRW."},
+{"id": "O056", "c": "O", "d": 2, "q": "Was ist die „Wüste“ in Osnabrück?", "a": ["Ein Stadtteil", "Ein Sandabbaugebiet", "Ein Biergarten", "Ein Tropenhaus im Zoo"], "e": "Ein Stadtteil südwestlich der Innenstadt – dort steht die Schlosswallhalle."},
+{"id": "O057", "c": "O", "d": 2, "q": "Nach wem ist der Stadtteil Widukindland benannt?", "a": ["Nach dem Sachsenherzog Widukind", "Nach einem Bischof", "Nach einem Fußballer", "Nach einem Bierbrauer"], "e": "Widukind kämpfte gegen Karl den Großen."},
+{"id": "O058", "c": "O", "d": 2, "q": "In welchem nördlichen Stadtteil liegt der Piesberg?", "a": ["Pye", "Sutthausen", "Nahne", "Voxtrup"], "e": "Der Piesberg liegt im Norden bei Pye."},
+{"id": "O059", "c": "O", "d": 2, "q": "Welcher Stadtteil liegt im Süden der Stadt?", "a": ["Sutthausen", "Pye", "Haste", "Eversburg"], "e": "Sutthausen liegt im Süden Richtung Teutoburger Wald."},
+{"id": "O060", "c": "O", "d": 2, "q": "In welchem Stadtteil liegt der Sportpark Gretesch?", "a": ["Darum-Gretesch-Lüstringen", "Weststadt", "Atter", "Westerberg"], "e": "Im Osten der Stadt."},
+{"id": "O061", "c": "O", "d": 1, "q": "Welcher große Autohersteller hat ein Werk in Osnabrück?", "a": ["Volkswagen", "BMW", "Mercedes-Benz", "Opel"], "e": "Das VW-Werk entstand aus Karmann."},
+{"id": "O062", "c": "O", "d": 2, "q": "Welches Unternehmen betrieb früher das heutige VW-Werk in Osnabrück?", "a": ["Karmann", "Borgward", "NSU", "Glas"], "e": "Karmann baute Karosserien und Cabrios."},
+{"id": "O063", "c": "O", "d": 2, "q": "Welches berühmte Auto ist mit Karmann verbunden?", "a": ["Karmann Ghia", "VW Golf GTI", "Porsche 911", "Trabant"], "e": "Der Karmann Ghia war ein Sportcoupé auf Käfer-Basis."},
+{"id": "O064", "c": "O", "d": 3, "q": "Welche Papierfabrik gehört zur Osnabrücker Industriegeschichte?", "a": ["Kämmerer", "Haindl", "Zanders", "Feldmühle"], "e": "Die Papierwerke Kämmerer – heute ist auch Felix Schoeller in Osnabrück."},
+{"id": "O065", "c": "O", "d": 2, "q": "Welche große Umweltstiftung hat ihren Sitz in Osnabrück?", "a": ["Deutsche Bundesstiftung Umwelt", "WWF Deutschland", "Greenpeace Deutschland", "NABU-Stiftung"], "e": "Die DBU fördert Umweltprojekte in ganz Deutschland."},
+{"id": "O066", "c": "O", "d": 3, "q": "Bis wann gab es das Osnabrücker Stahlwerk?", "a": ["1989", "1945", "1969", "2009"], "e": "Von den 1870ern bis 1989."},
+{"id": "O067", "c": "O", "d": 3, "q": "Wie lange gab es die Osnabrücker Aktien-Bierbrauerei?", "a": ["1860 bis 1987", "1648 bis 1848", "1920 bis 1950", "1990 bis 2020"], "e": "Sie war auch Mitinitiatorin der Maiwoche."},
+{"id": "O068", "c": "O", "d": 3, "q": "Wie heißt das Kupferunternehmen KME heute?", "a": ["cunova", "Aurubis", "Wieland", "Novelis"], "e": "Aus KME wurde cunova."},
+{"id": "O069", "c": "O", "d": 2, "q": "Welches große Modehaus steht an der Großen Straße?", "a": ["L&T", "KaDeWe", "Breuninger", "Engelhorn"], "e": "Lengermann & Trieschmann, kurz L&T."},
+{"id": "O070", "c": "O", "d": 2, "q": "Von wo bis wo verläuft die Einkaufsstraße „Große Straße“?", "a": ["Vom Neumarkt bis zum Nikolaiort", "Vom Bahnhof bis zum Zoo", "Vom Dom bis zum Piesberg", "Vom Hafen bis zum Schloss"], "e": "Sie ist die Hauptachse der Innenstadt."},
+{"id": "O071", "c": "O", "d": 2, "q": "Wie heißt die Verlängerung der Großen Straße südlich des Neumarkts?", "a": ["Johannisstraße", "Lotter Straße", "Hasestraße", "Bierstraße"], "e": "Mit vielen internationalen Läden."},
+{"id": "O072", "c": "O", "d": 2, "q": "Wie heißt die Region rund um die Stadt?", "a": ["Osnabrücker Land", "Münsterland", "Emsland", "Ostwestfalen"], "e": "Das Osnabrücker Land."},
+{"id": "O073", "c": "O", "d": 2, "q": "In welcher Stadt hat die Hochschule Osnabrück einen zweiten Campus?", "a": ["Lingen (Ems)", "Bielefeld", "Münster", "Vechta"], "e": "Der Campus Lingen wurde 2012 eröffnet."},
+{"id": "O074", "c": "O", "d": 2, "q": "Wie viel Prozent der Beschäftigten in Osnabrück pendeln von außerhalb ein?", "a": ["Rund 59 %", "Rund 9 %", "Rund 29 %", "Rund 89 %"], "e": "Mehr als die Hälfte kommt von außerhalb."},
+{"id": "O075", "c": "O", "d": 2, "q": "Welcher See am Stadtrand ist beliebt zum Spazierengehen, aber kein Badesee?", "a": ["Rubbenbruchsee", "Attersee", "Alfsee", "Dümmer"], "e": "Baden geht nur im Attersee."},
+{"id": "O076", "c": "O", "d": 2, "q": "Welche Bahnhofsform hat der Osnabrücker Hauptbahnhof?", "a": ["Turmbahnhof", "Kopfbahnhof", "Tiefbahnhof", "Inselbahnhof ohne Kreuzung"], "e": "Zwei Strecken kreuzen sich auf zwei Ebenen."},
+{"id": "O077", "c": "O", "d": 3, "q": "Wie hieß der Bahnhof Osnabrück-Altstadt früher?", "a": ["Osnabrück-Hasetor", "Osnabrück-Dom", "Osnabrück-Heger Tor", "Osnabrück-Nord"], "e": "Früher Hasetor."},
+{"id": "O078", "c": "O", "d": 3, "q": "Was eröffnete 1870 am Piesberg?", "a": ["Das Piesberger Gesellschaftshaus", "Ein Bahnhof", "Ein Freibad", "Ein Kino"], "e": "Ein Treffpunkt für die Bergleute und ihre Familien."},
+{"id": "P001", "c": "P", "d": 1, "q": "Welcher Bundeskanzler wurde in Osnabrück geboren?", "a": ["Olaf Scholz", "Helmut Kohl", "Gerhard Schröder", "Helmut Schmidt"], "e": "Olaf Scholz kam 1958 in Osnabrück zur Welt."},
+{"id": "P002", "c": "P", "d": 2, "q": "In welchem Jahr wurde Olaf Scholz in Osnabrück geboren?", "a": ["1958", "1948", "1968", "1978"], "e": "1958."},
+{"id": "P003", "c": "P", "d": 1, "q": "Welcher Bundespräsident stammt aus Osnabrück?", "a": ["Christian Wulff", "Joachim Gauck", "Horst Köhler", "Roman Herzog"], "e": "Christian Wulff, geboren 1959."},
+{"id": "P004", "c": "P", "d": 2, "q": "Was macht Osnabrück politisch einzigartig?", "a": ["Die Stadt brachte einen Bundeskanzler und einen Bundespräsidenten hervor", "Hier wurde das Grundgesetz unterschrieben", "Hier tagte der Bundestag", "Hier wurde die SPD gegründet"], "e": "Scholz und Wulff kommen beide aus Osnabrück."},
+{"id": "P005", "c": "P", "d": 2, "q": "Wann war Boris Pistorius Oberbürgermeister von Osnabrück?", "a": ["2006 bis 2013", "1991 bis 2006", "2013 bis 2021", "1998 bis 2002"], "e": "Danach wurde er niedersächsischer Innenminister."},
+{"id": "P006", "c": "P", "d": 2, "q": "Welches Bundesamt übernahm Boris Pistorius 2023?", "a": ["Bundesverteidigungsminister", "Bundesinnenminister", "Bundesfinanzminister", "Bundesaußenminister"], "e": "Im Januar 2023 wurde er Verteidigungsminister."},
+{"id": "P007", "c": "P", "d": 2, "q": "Welches Land regierte Christian Wulff als Ministerpräsident?", "a": ["Niedersachsen", "Nordrhein-Westfalen", "Bremen", "Hamburg"], "e": "Von 2003 bis 2010."},
+{"id": "P008", "c": "P", "d": 2, "q": "An welcher Universität studierte Christian Wulff?", "a": ["Universität Osnabrück", "Universität Münster", "Universität Göttingen", "Universität Hamburg"], "e": "Er gehört zu den bekanntesten Absolventen."},
+{"id": "P009", "c": "P", "d": 2, "q": "Welches Amt hatte Eva Högl (geb. 1969 in Osnabrück) von 2020 bis 2025?", "a": ["Wehrbeauftragte des Bundestags", "Bundestagspräsidentin", "Justizministerin", "Bundesverfassungsrichterin"], "e": "Sie war Wehrbeauftragte."},
+{"id": "P010", "c": "P", "d": 3, "q": "Welche Ämter hatte der Osnabrücker Rudolf Seiters?", "a": ["Bundesminister und Bundestagsvizepräsident", "Bundeskanzler und Parteichef", "Bundespräsident", "EU-Kommissionspräsident"], "e": "Unter anderem Bundesinnenminister."},
+{"id": "P011", "c": "P", "d": 3, "q": "Wofür ist der Osnabrücker Paul Kirchhof bekannt?", "a": ["Verfassungsrichter und Steuerrechtsprofessor", "Fußballtrainer", "Komponist", "Astronaut"], "e": "Er war Richter am Bundesverfassungsgericht."},
+{"id": "P012", "c": "P", "d": 3, "q": "Welche Position hatte der Osnabrücker Thomas Bellut?", "a": ["ZDF-Intendant", "ARD-Vorsitzender", "Bundesbankpräsident", "DFB-Präsident"], "e": "Er leitete das ZDF."},
+{"id": "P013", "c": "P", "d": 2, "q": "Welche Oberbürgermeisterin wurde 2021 in Osnabrück gewählt?", "a": ["Katharina Pötter", "Katharina Fegebank", "Ursula Flick", "Franziska Giffey"], "e": "Katharina Pötter (CDU)."},
+{"id": "P014", "c": "P", "d": 2, "q": "Wer war von 1991 bis 2006 Oberbürgermeister?", "a": ["Hans-Jürgen Fip", "Boris Pistorius", "Wolfgang Griesert", "Carl Möller"], "e": "Hans-Jürgen Fip."},
+{"id": "P015", "c": "P", "d": 2, "q": "Wer war von 2013 bis 2021 Oberbürgermeister?", "a": ["Wolfgang Griesert", "Boris Pistorius", "Hans-Jürgen Fip", "Johannes von Miquel"], "e": "Wolfgang Griesert."},
+{"id": "P016", "c": "P", "d": 3, "q": "Wer war Johann Carl Bertram Stüve?", "a": ["Osnabrücker Bürgermeister und 1848 hannoverscher Innenminister", "Ein VfL-Spieler", "Der Architekt des Doms", "Ein Maler"], "e": "An ihn erinnert das Stüve-Denkmal am Heger Tor."},
+{"id": "P017", "c": "P", "d": 2, "q": "Welcher DJ und Produzent kommt aus Osnabrück?", "a": ["Robin Schulz", "Felix Jaehn", "Alle Farben", "Paul Kalkbrenner"], "e": "Robin Schulz, Jahrgang 1987."},
+{"id": "P018", "c": "P", "d": 2, "q": "Mit welchem Remix wurde Robin Schulz weltbekannt?", "a": ["„Prayer in C“", "„Ain't Nobody“", "„Lean On“", "„Titanium“"], "e": "Der Remix des Lilly-Wood-Songs ging um die Welt."},
+{"id": "P019", "c": "P", "d": 2, "q": "Welcher Reggae-Musiker stammt aus Osnabrück?", "a": ["Gentleman", "Seeed", "Patrice", "Jan Delay"], "e": "Gentleman, geboren 1975."},
+{"id": "P020", "c": "P", "d": 3, "q": "Wie heißt Gentleman mit bürgerlichem Namen?", "a": ["Tilmann Otto", "Tobias Otto", "Thomas Gentner", "Till Ottmann"], "e": "Tilmann Otto."},
+{"id": "P021", "c": "P", "d": 3, "q": "Welcher Rapper (geb. 1990) kommt aus Osnabrück?", "a": ["Metrickz", "Kollegah", "Cro", "Sido"], "e": "Metrickz."},
+{"id": "P022", "c": "P", "d": 2, "q": "Welcher Liedermacher („Dein ist mein ganzes Herz“) studierte in Osnabrück?", "a": ["Heinz Rudolf Kunze", "Herbert Grönemeyer", "Marius Müller-Westernhagen", "Peter Maffay"], "e": "Kunze ist Absolvent der Uni Osnabrück."},
+{"id": "P023", "c": "P", "d": 1, "q": "Welcher Schriftsteller wurde 1898 in Osnabrück geboren?", "a": ["Erich Maria Remarque", "Thomas Mann", "Hermann Hesse", "Bertolt Brecht"], "e": "Remarque wuchs in Osnabrück auf."},
+{"id": "P024", "c": "P", "d": 2, "q": "Wie hieß Remarque bei seiner Geburt?", "a": ["Erich Paul Remark", "Erich Maria Kramer", "Paul Erich Remarque", "Erich Moritz Remark"], "e": "Den Namen Erich Maria Remarque nahm er Anfang der 1920er an."},
+{"id": "P025", "c": "P", "d": 1, "q": "Welcher Antikriegsroman machte Remarque berühmt?", "a": ["Im Westen nichts Neues", "Die Blechtrommel", "Der Zauberberg", "Berlin Alexanderplatz"], "e": "Einer der meistverkauften deutschen Romane."},
+{"id": "P026", "c": "P", "d": 2, "q": "In welchem Jahr erschien „Im Westen nichts Neues“ als Buch?", "a": ["1929", "1919", "1939", "1949"], "e": "1929."},
+{"id": "P027", "c": "P", "d": 3, "q": "Wer drehte die Hollywood-Verfilmung von „Im Westen nichts Neues“ 1930?", "a": ["Lewis Milestone", "Alfred Hitchcock", "Billy Wilder", "Fritz Lang"], "e": "Lewis Milestone."},
+{"id": "P028", "c": "P", "d": 2, "q": "Welche Hollywood-Schauspielerin heiratete Remarque 1958?", "a": ["Paulette Goddard", "Greta Garbo", "Rita Hayworth", "Ingrid Bergman"], "e": "Paulette Goddard lebte mit ihm im Tessin."},
+{"id": "P029", "c": "P", "d": 2, "q": "Mit welcher Filmdiva hatte Remarque ab 1937 eine Beziehung?", "a": ["Marlene Dietrich", "Zarah Leander", "Hildegard Knef", "Romy Schneider"], "e": "Marlene Dietrich."},
+{"id": "P030", "c": "P", "d": 2, "q": "Was taten die Nationalsozialisten 1933 mit Remarques Büchern?", "a": ["Sie verbrannten sie öffentlich", "Sie machten sie zur Schullektüre", "Sie übersetzten sie", "Sie verfilmten sie"], "e": "Seine Bücher galten als „unerwünscht“."},
+{"id": "P031", "c": "P", "d": 3, "q": "Wann wurde Remarque die deutsche Staatsbürgerschaft aberkannt?", "a": ["1938", "1929", "1945", "1950"], "e": "1938; später wurde er US-Bürger."},
+{"id": "P032", "c": "P", "d": 3, "q": "Wo starb Remarque 1970?", "a": ["In Locarno", "In Osnabrück", "In New York", "In Berlin"], "e": "Er starb im Tessin und liegt in Ronco sopra Ascona begraben."},
+{"id": "P033", "c": "P", "d": 3, "q": "Welche Schwester Remarques wurde 1943 von den Nazis hingerichtet?", "a": ["Elfriede Scholz", "Erna Remark", "Paula Remark", "Maria Remarque"], "e": "Sie hatte sich kritisch über das Regime geäußert."},
+{"id": "P034", "c": "P", "d": 2, "q": "Welcher dieser Romane stammt von Remarque?", "a": ["Arc de Triomphe", "Der Zauberberg", "Die Blechtrommel", "Effi Briest"], "e": "Arc de Triomphe erschien 1946."},
+{"id": "P035", "c": "P", "d": 3, "q": "Welcher Remarque-Roman (1956) spielt in einer Stadt, die Osnabrück nachempfunden ist?", "a": ["Der schwarze Obelisk", "Drei Kameraden", "Die Nacht von Lissabon", "Der Funke Leben"], "e": "Das fiktive „Werdenbrück“ ist Osnabrück."},
+{"id": "P036", "c": "P", "d": 3, "q": "Welchen Remarque-Roman veröffentlichte er 1938?", "a": ["Drei Kameraden", "Im Westen nichts Neues", "Schatten im Paradies", "Der Weg zurück"], "e": "Drei Kameraden."},
+{"id": "P037", "c": "P", "d": 2, "q": "Wann wurde der Maler Felix Nussbaum in Osnabrück geboren?", "a": ["1904", "1884", "1924", "1944"], "e": "Am 11. Dezember 1904."},
+{"id": "P038", "c": "P", "d": 2, "q": "In welcher Stadt lebte Felix Nussbaum im Exil?", "a": ["Brüssel", "Paris", "London", "Amsterdam"], "e": "Ab 1937 lebte er in Brüssel."},
+{"id": "P039", "c": "P", "d": 2, "q": "Wo wurde Felix Nussbaum 1944 ermordet?", "a": ["Auschwitz", "Dachau", "Bergen-Belsen", "Buchenwald"], "e": "Er wurde nach Auschwitz-Birkenau deportiert."},
+{"id": "P040", "c": "P", "d": 3, "q": "Mit welchem Bild gelang Nussbaum 1931 der Durchbruch?", "a": ["Der tolle Platz", "Triumph des Todes", "Der Flüchtling", "Das Geheimnis"], "e": "Der tolle Platz."},
+{"id": "P041", "c": "P", "d": 3, "q": "Wie hieß Felix Nussbaums Frau?", "a": ["Felka Platek", "Anna Nussbaum", "Charlotte Salomon", "Else Lasker"], "e": "Die Malerin Felka Platek."},
+{"id": "P042", "c": "P", "d": 2, "q": "Welches Werk schrieb der Osnabrücker Staatsmann Justus Möser?", "a": ["Patriotische Phantasien", "Die Räuber", "Faust", "Nathan der Weise"], "e": "Möser war Jurist, Historiker und Publizist."},
+{"id": "P043", "c": "P", "d": 2, "q": "Wann wurde Justus Möser geboren?", "a": ["1720", "1620", "1820", "1920"], "e": "1720 in Osnabrück."},
+{"id": "P044", "c": "P", "d": 3, "q": "Welcher Bewohner des Amsterdamer Hinterhauses (Anne Frank) wurde in Osnabrück geboren?", "a": ["Peter van Pels", "Otto Frank", "Fritz Pfeffer", "Miep Gies"], "e": "Peter van Pels kam 1926 in Osnabrück zur Welt."},
+{"id": "P045", "c": "P", "d": 3, "q": "Welches Gremium leitete die Osnabrückerin Alena Buyx?", "a": ["Deutscher Ethikrat", "Bundesrat", "Wissenschaftsrat", "Sachverständigenrat Wirtschaft"], "e": "Die Medizinethikerin war Vorsitzende des Ethikrats."},
+{"id": "P046", "c": "P", "d": 3, "q": "Welcher Kunstrichtung gehörte der Osnabrücker Maler Friedrich Vordemberge-Gildewart an?", "a": ["Konstruktivismus", "Expressionismus", "Impressionismus", "Pop-Art"], "e": "Er war ein Pionier der abstrakten Kunst."},
+{"id": "P047", "c": "P", "d": 3, "q": "Bei welchem berühmten Film war der Osnabrücker Jost Vacano Kameramann?", "a": ["Das Boot", "Metropolis", "Lola rennt", "Good Bye, Lenin!"], "e": "Vacano drehte auch in Hollywood."},
+{"id": "P048", "c": "P", "d": 3, "q": "Welches berühmte Theater leitete der Osnabrücker Matthias Hartmann?", "a": ["Wiener Burgtheater", "Berliner Ensemble", "Thalia Theater", "Schaubühne"], "e": "Er war Direktor des Burgtheaters."},
+{"id": "P049", "c": "P", "d": 2, "q": "Welchen Beruf hat der Osnabrücker Jan Fleischhauer?", "a": ["Journalist und Kolumnist", "Fußballtrainer", "Koch", "Politiker"], "e": "Bekannt für seine Kolumnen."},
+{"id": "P050", "c": "P", "d": 3, "q": "Welchen Beruf hat der Osnabrücker Jörg Schieb?", "a": ["Technikjournalist", "Rennfahrer", "Bischof", "Opernsänger"], "e": "Er erklärt digitale Themen in Medien."},
+{"id": "P051", "c": "P", "d": 3, "q": "Wer war Gründungsverleger der Neuen Osnabrücker Zeitung?", "a": ["Leo Victor Fromm", "Axel Springer", "Rudolf Augstein", "Gerd Bucerius"], "e": "Leo Victor Fromm."},
+{"id": "P052", "c": "P", "d": 3, "q": "Was ist der Osnabrücker Kalla Wefel?", "a": ["Kabarettist und Musiker", "Bürgermeister", "Zoodirektor", "Fußballprofi"], "e": "Kalla Wefel ist Kabarettist."},
+{"id": "P053", "c": "P", "d": 3, "q": "Welchen Beruf hat der Osnabrücker Uwe Fellensiek?", "a": ["Schauspieler", "Bildhauer", "Pilot", "Bischof"], "e": "Er ist aus vielen TV-Produktionen bekannt."},
+{"id": "P054", "c": "P", "d": 3, "q": "Was war der Osnabrücker Uwe E. Reinhardt?", "a": ["Gesundheitsökonom in Princeton", "Astronaut", "Fußballtrainer", "Dirigent"], "e": "Ein einflussreicher Gesundheitsökonom in den USA."},
+{"id": "P055", "c": "P", "d": 3, "q": "In welchem Fach war der Osnabrücker Reinhold Remmert bekannt?", "a": ["Mathematik", "Chemie", "Medizin", "Jura"], "e": "Ein bedeutender Mathematiker."},
+{"id": "P056", "c": "P", "d": 3, "q": "Welches Bistum leitete der Osnabrücker Hubertus Brandenburg?", "a": ["Stockholm", "Hamburg", "Münster", "Kopenhagen"], "e": "Er war Bischof von Stockholm."},
+{"id": "P057", "c": "P", "d": 3, "q": "Welche Auszeichnung der Stadt erhielt Remarque 1964?", "a": ["Die Justus-Möser-Medaille", "Den Karlspreis", "Den Nobelpreis", "Die Goldene Kamera"], "e": "Die Justus-Möser-Medaille."},
+{"id": "P058", "c": "P", "d": 1, "q": "In welchem Gebäude hat die Universität Osnabrück ihren Hauptsitz?", "a": ["Im Schloss", "Im Rathaus", "Im Dom", "Im Hauptbahnhof"], "e": "Das Barockschloss ist Hauptgebäude und Verwaltungssitz."},
+{"id": "P059", "c": "P", "d": 2, "q": "In welchem Jahr wurde die Universität Osnabrück gegründet?", "a": ["1974", "1648", "1919", "1999"], "e": "1974."},
+{"id": "P060", "c": "P", "d": 3, "q": "Auf welche alte Hochschule beruft sich die Universität Osnabrück?", "a": ["Eine Jesuitenuniversität von 1632", "Eine Hanseakademie von 1412", "Eine Ritterschule von 1171", "Eine Klosterschule von 804"], "e": "Die „Academia Carolina Osnabrugensis“."},
+{"id": "P061", "c": "P", "d": 2, "q": "Wo verteilen sich die Gebäude der Universität?", "a": ["Auf Innenstadt und Westerberg", "Nur auf den Piesberg", "Auf einen einzigen Campus am Stadtrand", "Auf Osnabrück und Münster"], "e": "Es gibt keinen zentralen Campus."},
+{"id": "P062", "c": "P", "d": 2, "q": "Wie viele Fachbereiche hat die Universität Osnabrück?", "a": ["Acht", "Drei", "Zwanzig", "Fünfzehn"], "e": "Acht Fachbereiche."},
+{"id": "P063", "c": "P", "d": 2, "q": "Für welches Forschungsinstitut zu Migration ist die Uni Osnabrück bekannt?", "a": ["IMIS", "DIW", "MPI", "ZEW"], "e": "Das Institut für Migrationsforschung und Interkulturelle Studien."},
+{"id": "P064", "c": "P", "d": 2, "q": "Welcher interdisziplinäre Studiengang der Uni Osnabrück ist besonders bekannt?", "a": ["Cognitive Science", "Weinbau", "Raumfahrttechnik", "Meeresbiologie"], "e": "Das Institut für Kognitionswissenschaft gilt als Vorreiter."},
+{"id": "P065", "c": "P", "d": 3, "q": "Welchen steuerrechtlichen Master bietet die Uni Osnabrück an?", "a": ["LL.M. Taxation", "MBA Golf Management", "M.Sc. Astrophysik", "M.A. Ägyptologie"], "e": "Steuerwissenschaften sind ein Schwerpunkt."},
+{"id": "P066", "c": "P", "d": 3, "q": "Welche Pädagogische Hochschule ging 1974 in der Universität auf?", "a": ["Adolf-Reichwein-Hochschule", "Pestalozzi-Hochschule", "Fröbel-Akademie", "Humboldt-Kolleg"], "e": "Die PH saß bereits seit 1953 im Schloss."},
+{"id": "P067", "c": "P", "d": 3, "q": "Welcher Ort war bis 1995 ein Standort der Universität Osnabrück?", "a": ["Vechta", "Lingen", "Meppen", "Bramsche"], "e": "Danach wurde Vechta eigenständig."},
+{"id": "P068", "c": "P", "d": 3, "q": "Wie viele Bände hat die Universitätsbibliothek etwa?", "a": ["1,66 Millionen", "166.000", "16,6 Millionen", "16.600"], "e": "Stand 2020."},
+{"id": "P069", "c": "P", "d": 3, "q": "Zu welchem Thema gibt es seit 1999 einen DFG-Sonderforschungsbereich an der Uni?", "a": ["Membranproteine", "Vulkanismus", "Meeresströmungen", "Raumfahrt"], "e": "Membranproteine."},
+{"id": "P070", "c": "P", "d": 3, "q": "Wofür steht ELSI an der Uni Osnabrück?", "a": ["European Legal Studies Institute", "Electronic Learning Systems Institute", "Environmental Life Science Initiative", "English Language Studies Institute"], "e": "Ein Institut für europäisches Recht."},
+{"id": "P071", "c": "P", "d": 2, "q": "Wie viele Studierende haben Universität und Hochschule zusammen etwa?", "a": ["Rund 28.000", "Rund 8.000", "Rund 58.000", "Rund 98.000"], "e": "Zusammen rund 28.000."},
+{"id": "P072", "c": "P", "d": 2, "q": "Seit wann heißt die Fachhochschule „Hochschule Osnabrück“?", "a": ["2010", "1971", "1990", "2020"], "e": "Seit 2010."},
+{"id": "P073", "c": "P", "d": 3, "q": "Seit wann ist die Hochschule Osnabrück eine Stiftung?", "a": ["2003", "1971", "1993", "2013"], "e": "Seit dem 1. Januar 2003."},
+{"id": "P074", "c": "P", "d": 3, "q": "Wofür steht die Fakultät AuL der Hochschule?", "a": ["Agrarwissenschaften und Landschaftsarchitektur", "Architektur und Logistik", "Automobil und Leichtbau", "Angewandte und Lebenswissenschaften"], "e": "Sie sitzt in Haste."},
+{"id": "P075", "c": "P", "d": 3, "q": "Auf welche Einrichtung geht das Institut für Musik der Hochschule zurück?", "a": ["Das Städtische Konservatorium von 1919", "Den Domchor von 1648", "Die Militärkapelle von 1815", "Das Musikgymnasium von 1974"], "e": "Das Konservatorium wurde 1919 gegründet."},
+{"id": "P076", "c": "P", "d": 3, "q": "Welche Professur wurde 1987 an der Hochschule Osnabrück als erste in Deutschland eingerichtet?", "a": ["Pflegewissenschaft", "Informatik", "Sportmanagement", "Tiermedizin"], "e": "Die erste Professur für Pflegewissenschaft."},
+{"id": "P077", "c": "P", "d": 3, "q": "Wie heißt das Formula-Student-Team der Hochschule?", "a": ["Ignition Racing", "Hase Speed", "Lila Racing", "Westerberg Motorsport"], "e": "Ignition Racing."},
+{"id": "P078", "c": "P", "d": 3, "q": "Wann wurde der Caprivi-Campus der Hochschule eingeweiht?", "a": ["2004", "1994", "2014", "1984"], "e": "2004 am Westerberg."},
+{"id": "P079", "c": "P", "d": 3, "q": "Welche Fächer sind im Osnabrücker Schloss untergebracht?", "a": ["Musikwissenschaft und Evangelische Theologie", "Medizin und Zahnmedizin", "Chemie und Physik", "Sport und Agrarwissenschaft"], "e": "Die Schlossaula dient für Konzerte und Kongresse."},
+{"id": "P080", "c": "P", "d": 3, "q": "Welche Hochschule zog 1953 ins Osnabrücker Schloss?", "a": ["Die Pädagogische Hochschule aus Celle", "Die Uni Münster", "Die Kunstakademie Düsseldorf", "Die TU Hannover"], "e": "Sie wurde später Teil der Universität."},
+{"id": "P081", "c": "P", "d": 3, "q": "Welche Sportart betrieb Brigitte Scharmacher, Deutsche Meisterin aus Osnabrück?", "a": ["Tischtennis", "Tennis", "Badminton", "Volleyball"], "e": "Tischtennis hat in Osnabrück Tradition."},
+{"id": "P082", "c": "P", "d": 3, "q": "Welches Fach lehrte der Osnabrücker Ferdinand Kirchhof – ehemals Vizepräsident des Bundesverfassungsgerichts?", "a": ["Rechtswissenschaft", "Medizin", "Physik", "Musik"], "e": "Wie sein Bruder Paul war er Verfassungsrichter."},
+{"id": "P083", "c": "P", "d": 3, "q": "Welche Schauspielerin und Musicaldarstellerin (Jahrgang 1995) stammt aus Osnabrück?", "a": ["Olivia Papoli-Barawati", "Helene Fischer", "Jella Haase", "Emilia Schüle"], "e": "Olivia Papoli-Barawati."},
+{"id": "P084", "c": "P", "d": 3, "q": "Welche Rolle hatte der Osnabrücker Stefan Moser?", "a": ["Sportreporter", "Koch", "Bischof", "Bürgermeister"], "e": "Bekannt von RTL und Eurosport."},
+{"id": "P085", "c": "P", "d": 1, "q": "Welcher Osnabrücker Maler hat ein eigenes Museum, entworfen von Daniel Libeskind?", "a": ["Felix Nussbaum", "Otto Dix", "Max Ernst", "Emil Nolde"], "e": "Das Felix-Nussbaum-Haus zeigt die weltweit größte Sammlung seiner Werke."}
+]
+</script>
+<script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+{
+const CATS={G:'Geschichte',V:'VfL & Sport',K:'Katharinenviertel',S:'Kultur & Sehenswertes',O:'Stadt & Geografie',P:'Köpfe & Uni'};
+const KEY='osq-solved-v1';
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const Q=JSON.parse($('fragen').textContent);
+const byId=Object.fromEntries(Q.map(q=>[q.id,q]));
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const SCREENS=['start','game','end','host','player'];
+const screen=id=>{SCREENS.forEach(s=>$(s).hidden=s!==id);document.body.classList.toggle('compact',id!=='start');window.scrollTo({top:0})};
+
+/* ---------- Einzelspiel ---------- */
+let solved=new Set(),run=null;
+try{solved=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...solved]))}catch(e){}};
+
+function home(){
+  if(host)hostStop();
+  screen('start');run=null;
+  $('cats').innerHTML=Object.entries(CATS).map(([k,n])=>{
+    const all=Q.filter(q=>q.c==k),s=all.filter(q=>solved.has(q.id)).length;
+    return `<button class="cat" data-cat="${k}"><span class="top"><b>${n}</b><small>${s} / ${all.length}</small></span><span class="bar"><i style="width:${s/all.length*100}%"></i></span></button>`}).join('');
+  const s=Q.filter(q=>solved.has(q.id)).length;
+  $('solved').textContent=s;$('all').textContent=Q.length;
+  $('solvedbar').style.width=(s/Q.length*100)+'%';
+}
+
+function start(mode,cat){
+  let pool,players=null;
+  if(mode=='quick')pool=shuffle(Q).slice(0,10);
+  else if(mode=='big')pool=shuffle(Q).slice(0,25);
+  else if(mode=='hard')pool=shuffle(Q.filter(q=>q.d==3)).slice(0,15);
+  else if(mode=='cat'){const c=Q.filter(q=>q.c==cat);pool=[...shuffle(c.filter(q=>!solved.has(q.id))),...shuffle(c.filter(q=>solved.has(q.id)))].slice(0,10)}
+  else if(mode=='duo'){pool=shuffle(Q).slice(0,20);players=[$('p1').value.trim()||'Spieler 1',$('p2').value.trim()||'Spieler 2']}
+  else pool=[...shuffle(Q.filter(q=>!solved.has(q.id))),...shuffle(Q.filter(q=>solved.has(q.id)))];
+  run={mode,cat,ids:pool.map(q=>q.id),orders:pool.map(()=>shuffle([0,1,2,3])),i:0,score:0,streak:0,best:0,answers:[],players,pts:players?[0,0]:null};
+  show();
+}
+
+function show(){
+  screen('game');
+  const q=byId[run.ids[run.i]],ord=run.orders[run.i],n=run.ids.length;
+  $('count').textContent=`Frage ${run.i+1} von ${n}`;
+  $('progbar').style.width=(run.i/n*100)+'%';
+  $('score').textContent=run.score;$('streak').textContent=run.streak;
+  $('turn').textContent=run.players?`${run.players[run.i%2]} ist dran`:'';
+  $('tag').textContent=CATS[q.c];
+  $('stars').textContent='★'.repeat(q.d)+'☆'.repeat(3-q.d);
+  $('q').textContent=q.q;
+  $('opts').innerHTML=ord.map((o,k)=>`<button class="opt" data-o="${o}"><kbd>${k+1}</kbd><span>${esc(q.a[o])}</span></button>`).join('');
+  $('fb').hidden=true;$('next').hidden=true;
+}
+
+function answer(o){
+  if(!run||run.answers[run.i]!==undefined)return;
+  const q=byId[run.ids[run.i]];
+  run.answers[run.i]=o;
+  if(o==0){run.score+=q.d;run.streak++;run.best=Math.max(run.best,run.streak);solved.add(q.id);save();if(run.pts)run.pts[run.i%2]+=q.d}
+  else run.streak=0;
+  document.querySelectorAll('.opt').forEach(b=>{b.disabled=true;const v=+b.dataset.o;if(v==0)b.classList.add('right');else if(v==o)b.classList.add('wrong')});
+  const ok=o==0,fb=$('fb');
+  fb.className='fb '+(ok?'ok':'no');fb.hidden=false;
+  $('fbh').textContent=ok?['Richtig!','Genau so!','Stark!','Volltreffer!'][Math.floor(Math.random()*4)]+` +${q.d}`:'Leider nicht.';
+  $('fbt').textContent=(ok?'':'Richtig ist: '+q.a[0]+'. ')+q.e;
+  $('score').textContent=run.score;$('streak').textContent=run.streak;
+  const nx=$('next');nx.hidden=false;nx.textContent=run.i+1<run.ids.length?'Weiter':'Ergebnis ansehen';
+  nx.focus({preventScroll:true});
+}
+
+function next(){if(!run)return;if(run.i+1<run.ids.length){run.i++;show()}else end()}
+
+function end(){
+  screen('end');
+  const qs=run.ids.map(i=>byId[i]),max=qs.reduce((s,q)=>s+q.d,0),right=run.answers.filter(a=>a==0).length;
+  const p=Math.round(run.score/max*100);
+  $('pct').textContent=p+' %';
+  const ranks=[[95,'Steckenpferd-Legende','Mehr Osnabrück geht nicht. Der Oberbürgermeister sollte dir eine Brezel überreichen.'],[80,'Friedensstadt-Profi','Du kennst dich aus, vom Dom bis zur Bremer Brücke.'],[60,'Echte Osnabrücker Seele','Solide! Ein paar Ecken der Stadt warten noch auf dich.'],[40,'Wahl-Osnabrücker','Ein guter Anfang. Ein Spaziergang durchs Katharinenviertel hilft.'],[0,'Frisch zugezogen','Kein Problem – jetzt kennst du schon ein paar Geschichten mehr.']];
+  const r=ranks.find(x=>p>=x[0]);
+  $('rank').textContent=r[1];
+  $('sum').textContent=`${right} von ${qs.length} richtig · ${run.score} von ${max} Punkten · beste Serie: ${run.best}. ${r[2]}`;
+  const d=$('duores');
+  if(run.players){
+    d.hidden=false;
+    d.innerHTML=run.players.map((n,k)=>`<div>${esc(n)}<b>${run.pts[k]} Punkte</b></div>`).join('');
+    $('rank').textContent=run.pts[0]==run.pts[1]?'Unentschieden!':`${run.players[run.pts[0]>run.pts[1]?0:1]} gewinnt das Duell!`;
+    $('pct').textContent=`${run.pts[0]} : ${run.pts[1]}`;
+    $('sum').textContent=`Zusammen ${right} von ${qs.length} richtig. Revanche?`;
+  }else d.hidden=true;
+  const wrong=qs.map((q,k)=>[q,run.answers[k]]).filter(([q,a])=>a!==0);
+  $('review').innerHTML=wrong.length?`<h3>Zum Nachlesen: deine falschen Antworten</h3>`+wrong.map(([q,a])=>`<div class="rv"><b>${esc(q.q)}</b><span class="y">Deine Antwort: ${esc(a===undefined?'–':q.a[a])}</span><br><span class="r">Richtig: ${esc(q.a[0])}</span><small>${esc(q.e)}</small></div>`).join(''):'<h3>Alles richtig – keine Fehler zum Nachlesen!</h3>';
+}
+
+/* ---------- Mehrspieler ---------- */
+const PEER_OPTS=window.OSQ_PEER||{};
+const PREFIX='osnaquiz-26-';
+const LETTERS='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+const newCode=()=>Array.from({length:5},()=>LETTERS[Math.floor(Math.random()*LETTERS.length)]).join('');
+const scoreFor=(d,left,dur)=>Math.round(d*100*(0.5+0.5*Math.max(0,left)/dur)/10)*10;
+const peerReady=()=>typeof Peer!=='undefined';
+let host=null;
+
+function ranking(){
+  return [...host.players.values()].sort((a,b)=>b.score-a.score||a.name.localeCompare(b.name));
+}
+function rankOf(p){const r=ranking();let pl=1;for(let k=0;k<r.length;k++){if(k>0&&r[k].score<r[k-1].score)pl=k+1;if(r[k]===p)return pl}return r.length}
+function boardData(){return ranking().map(p=>({name:p.name,score:p.score,last:p.last||0}))}
+function boardHTML(b,me){
+  let pl=0;
+  return b.map((p,k)=>{if(k==0||p.score<b[k-1].score)pl=k+1;return `<div class="row${me&&p.name===me?' me':''}"><span class="pl">${pl}.</span><span>${esc(p.name)}${p.last?`<span class="plus">+${p.last}</span>`:''}</span><b>${p.score}</b></div>`}).join('');
+}
+function send(p,msg){try{if(p.conn&&p.conn.open)p.conn.send(msg)}catch(e){}}
+function broadcast(msg){host.players.forEach(p=>send(p,msg))}
+
+function hostCreate(){
+  if(!peerReady()){alert2('Die Verbindungs-Bibliothek konnte nicht geladen werden. Ist das Gerät online?');return}
+  const n=+$('mpn').value,cat=$('mpcat').value,dur=+$('mpt').value;
+  host={code:newCode(),players:new Map(),n,cat,dur,phase:'lobby',i:-1,qs:[],orders:[],timer:null};
+  screen('host');$('hlobby').hidden=false;$('hq').hidden=true;$('hend').hidden=true;
+  $('herr').textContent='';$('hcode').textContent='…';$('qr').innerHTML='';$('hurl').textContent='Verbinde …';
+  renderLobby();
+  openPeer();
+}
+function openPeer(){
+  const h=host;
+  h.peer=new Peer(PREFIX+h.code,PEER_OPTS);
+  h.peer.on('open',()=>{
+    if(host!==h)return;
+    const base=location.href.split(/[?#]/)[0];
+    const url=base+'?spiel='+h.code;
+    $('hcode').textContent=h.code;$('hurl').textContent=url;
+    $('qr').innerHTML='';
+    try{new QRCode($('qr'),{text:url,width:320,height:320,correctLevel:QRCode.CorrectLevel.M})}catch(e){$('qr').textContent='QR-Code konnte nicht erstellt werden.'}
+    if(location.protocol==='file:')$('herr').textContent='Hinweis: Die Datei ist nur lokal geöffnet. Damit Handys mitspielen können, muss sie im Internet liegen (Webspace hochladen).';
+  });
+  h.peer.on('connection',conn=>{
+    conn.on('data',m=>onHostData(conn,m));
+    conn.on('close',()=>{h.players.forEach(p=>{if(p.conn===conn)p.conn=null});if(host===h){renderLobby();if(h.phase==='q')renderWho()}});
+  });
+  h.peer.on('error',e=>{
+    if(host!==h)return;
+    if(e.type==='unavailable-id'){h.peer.destroy();h.code=newCode();openPeer();return}
+    if(e.type==='peer-unavailable')return;
+    $('herr').textContent='Verbindungsproblem ('+e.type+'). Bitte Seite neu laden.';
+  });
+  h.peer.on('disconnected',()=>{if(host===h&&!h.peer.destroyed)setTimeout(()=>{try{h.peer.reconnect()}catch(e){}},1000)});
+}
+function hostStop(){
+  if(!host)return;clearInterval(host.timer);
+  try{host.peer.destroy()}catch(e){}
+  host=null;
+}
+
+function onHostData(conn,m){
+  const h=host;if(!h||!m||typeof m!=='object')return;
+  if(m.t==='join'){
+    let name=String(m.name||'').replace(/\s+/g,' ').trim().slice(0,20)||'Gast';
+    const pid=String(m.pid||'').slice(0,40);
+    let p=h.players.get(pid);
+    if(!p){
+      if(h.phase!=='lobby'&&h.phase!=='end'&&h.players.size>=60)return;
+      const taken=new Set([...h.players.values()].map(x=>x.name.toLowerCase()));
+      let nm=name,k=2;while(taken.has(nm.toLowerCase()))nm=name+' '+k++;
+      p={pid,name:nm,score:0,ans:{},last:0,conn};
+      h.players.set(pid,p);
+    }else p.conn=conn;
+    send(p,{t:'welcome',name:p.name});
+    resync(p);renderLobby();if(h.phase==='q')renderWho();
+  }else if(m.t==='ans'){
+    const p=[...h.players.values()].find(x=>x.conn===conn);
+    if(!p||h.phase!=='q'||m.i!==h.i||p.ans[h.i])return;
+    const c=+m.c;if(!(c>=0&&c<4))return;
+    const left=h.dur*1000-(Date.now()-h.t0);
+    p.ans[h.i]={c,left};
+    renderWho();
+    const active=[...h.players.values()].filter(x=>x.conn);
+    if(active.every(x=>x.ans[h.i]))reveal();
+  }
+}
+function qMsg(){
+  const h=host,q=h.qs[h.i],o=h.orders[h.i];
+  return {t:'q',i:h.i,n:h.qs.length,text:q.q,opts:o.map(k=>q.a[k]),dur:h.dur,left:Math.max(0,h.dur*1000-(Date.now()-h.t0))};
+}
+function revMsg(p){
+  const h=host,q=h.qs[h.i],o=h.orders[h.i],a=p.ans[h.i];
+  return {t:'rev',i:h.i,correct:o.indexOf(0),text:q.a[0],exp:q.e,answered:!!a,right:!!a&&o[a.c]===0,pts:p.last,total:p.score,rank:rankOf(p),of:h.players.size,last:h.i+1>=h.qs.length};
+}
+function resync(p){
+  const h=host;
+  if(h.phase==='lobby')send(p,{t:'lobby'});
+  else if(h.phase==='q'){if(p.ans[h.i])send(p,{t:'wait',msg:'Antwort gespeichert – warte auf die Auflösung.'});else send(p,qMsg())}
+  else if(h.phase==='rev')send(p,revMsg(p));
+  else if(h.phase==='end')send(p,{t:'end',board:boardData()});
+}
+function renderLobby(){
+  if(!host)return;
+  const ps=[...host.players.values()];
+  $('pcount').textContent=ps.filter(p=>p.conn).length;
+  $('plist').innerHTML=ps.length?ps.map(p=>`<span class="chip${p.conn?'':' off'}">${esc(p.name)}</span>`).join(''):'<span class="note">Noch niemand da …</span>';
+  $('hstart').disabled=!ps.some(p=>p.conn);
+}
+function renderWho(){
+  const h=host,ps=[...h.players.values()].filter(p=>p.conn||p.ans[h.i]);
+  $('hans').textContent=ps.filter(p=>p.ans[h.i]).length;$('htot').textContent=ps.filter(p=>p.conn).length;
+  $('hwho').innerHTML=ps.map(p=>`<span class="chip${p.ans[h.i]?' done':''}${p.conn?'':' off'}">${esc(p.name)}</span>`).join('');
+}
+function hostBegin(){
+  const h=host;
+  let pool=h.cat==='all'?Q:Q.filter(q=>q.c===h.cat);
+  h.qs=shuffle(pool).slice(0,h.n);h.orders=h.qs.map(()=>shuffle([0,1,2,3]));
+  h.players.forEach(p=>{p.score=0;p.ans={};p.last=0});
+  h.i=-1;$('hlobby').hidden=true;$('hend').hidden=true;$('hq').hidden=false;
+  nextQ();
+}
+function nextQ(){
+  const h=host;h.i++;
+  if(h.i>=h.qs.length)return hostEnd();
+  h.phase='q';h.t0=Date.now();
+  h.players.forEach(p=>p.last=0);
+  const q=h.qs[h.i],o=h.orders[h.i];
+  $('hnum').textContent=`Frage ${h.i+1} von ${h.qs.length}`;
+  $('htag').textContent=CATS[q.c];$('hstars').textContent='★'.repeat(q.d)+'☆'.repeat(3-q.d);
+  $('hqtext').textContent=q.q;
+  $('hopts').innerHTML=o.map((k,j)=>`<div class="hopt c${j}"><i>${'ABCD'[j]}</i><span>${esc(q.a[k])}</span></div>`).join('');
+  $('hexpl').hidden=true;$('hboardwrap').hidden=true;$('hreveal').hidden=false;$('hnext').hidden=true;$('hwho').hidden=false;
+  renderWho();
+  broadcast(qMsg());
+  clearInterval(h.timer);
+  h.timer=setInterval(()=>{
+    const left=h.dur*1000-(Date.now()-h.t0);
+    $('htimer').style.width=Math.max(0,left/(h.dur*10))+'%';
+    $('hsec').textContent=Math.max(0,Math.ceil(left/1000))+' s';
+    if(left<=0)reveal();
+  },200);
+}
+function reveal(){
+  const h=host;if(!h||h.phase!=='q')return;
+  clearInterval(h.timer);h.phase='rev';
+  const q=h.qs[h.i],o=h.orders[h.i],ci=o.indexOf(0);
+  h.players.forEach(p=>{const a=p.ans[h.i];p.last=a&&o[a.c]===0?scoreFor(q.d,a.left,h.dur*1000):0;p.score+=p.last});
+  document.querySelectorAll('.hopt').forEach((el,j)=>el.classList.add(j===ci?'win':'dim'));
+  $('hexpl').hidden=false;$('hexpl').textContent='Richtig: '+q.a[0]+'. '+q.e;
+  $('hboardwrap').hidden=false;$('hboard').innerHTML=boardHTML(boardData().slice(0,8));
+  $('hreveal').hidden=true;$('hnext').hidden=false;$('hwho').hidden=true;
+  $('hnext').textContent=h.i+1<h.qs.length?'Nächste Frage':'Zur Punkteliste';
+  $('htimer').style.width='0';$('hsec').textContent='0 s';
+  h.players.forEach(p=>send(p,revMsg(p)));
+}
+function hostEnd(){
+  const h=host;h.phase='end';clearInterval(h.timer);
+  $('hq').hidden=true;$('hend').hidden=false;
+  h.players.forEach(p=>p.last=0);
+  const b=boardData();
+  const top=[b[1],b[0],b[2]];
+  $('podium').innerHTML=top.map((p,k)=>p?`<div class="p${[2,1,3][k]}"><em>${[2,1,3][k]}</em><b>${esc(p.name)}</b><span>${p.score} Punkte</span></div>`:'<div style="background:none"></div>').join('');
+  $('hfinal').innerHTML=boardHTML(b);
+  broadcast({t:'end',board:b});
+}
+
+/* Spieler am Handy */
+let me=null;
+function alert2(t){const e=$('herr');if(e)e.textContent=t}
+function playerInit(code){
+  screen('player');$('home').hidden=true;
+  let pid='';try{pid=sessionStorage.getItem('osq-pid')||''}catch(e){}
+  if(!pid){pid=Math.random().toString(36).slice(2)+Date.now().toString(36);try{sessionStorage.setItem('osq-pid',pid)}catch(e){}}
+  let nm='';try{nm=localStorage.getItem('osq-name')||''}catch(e){}
+  me={code,pid,name:nm,conn:null,peer:null,score:0,answered:-1};
+  $('pcode').textContent=code;$('pname').value=nm;
+  pShow('pjoin');
+}
+function pShow(id){['pjoin','pwait','pq','pres','pend'].forEach(s=>$(s).hidden=s!==id)}
+function playerJoin(){
+  const name=$('pname').value.replace(/\s+/g,' ').trim().slice(0,20);
+  if(!name){$('perr').textContent='Bitte gib deinen Namen ein.';return}
+  if(!peerReady()){$('perr').textContent='Verbindung nicht möglich – bist du online?';return}
+  try{localStorage.setItem('osq-name',name)}catch(e){}
+  me.name=name;$('perr').textContent='';$('pgo').disabled=true;$('pgo').textContent='Verbinde …';
+  connectPlayer();
+}
+function connectPlayer(){
+  try{me.peer&&me.peer.destroy()}catch(e){}
+  const peer=new Peer(PEER_OPTS);me.peer=peer;
+  const fail=t=>{$('pgo').disabled=false;$('pgo').textContent='Erneut versuchen';$('perr').textContent=t;pShow('pjoin')};
+  peer.on('open',()=>{
+    const conn=peer.connect(PREFIX+me.code,{reliable:true});me.conn=conn;
+    const to=setTimeout(()=>{if(!conn.open)fail('Keine Verbindung zum Spiel. Ist der Spielcode richtig und läuft das Spiel noch?')},12000);
+    conn.on('open',()=>{clearTimeout(to);conn.send({t:'join',name:me.name,pid:me.pid})});
+    conn.on('data',onPlayerData);
+    conn.on('close',()=>{if(me.conn===conn){$('pgo').disabled=false;$('pgo').textContent='Wieder verbinden';$('perr').textContent='Die Verbindung ist abgebrochen.';pShow('pjoin')}});
+  });
+  peer.on('error',e=>fail(e.type==='peer-unavailable'?'Dieses Spiel wurde nicht gefunden. Prüfe den Code oder scanne den QR-Code erneut.':'Verbindungsproblem ('+e.type+').'));
+}
+function onPlayerData(m){
+  if(!m||typeof m!=='object')return;
+  clearInterval(me.timer);
+  if(m.t==='welcome'){me.name=String(m.name);$('pwaith').textContent='Du bist dabei, '+me.name+'!';$('pwaitt').textContent='Warte, bis die Spielleitung startet. Die Fragen erscheinen hier und auf dem großen Bildschirm.';pShow('pwait')}
+  else if(m.t==='lobby'){pShow('pwait')}
+  else if(m.t==='wait'){$('pwaith').textContent='Antwort gespeichert';$('pwaitt').textContent=String(m.msg||'');pShow('pwait')}
+  else if(m.t==='q'){
+    pShow('pq');me.qi=m.i;
+    $('pnum').textContent=`Frage ${m.i+1} von ${m.n}`;
+    $('pqtext').textContent=String(m.text);
+    $('popts').innerHTML=(m.opts||[]).slice(0,4).map((t,j)=>`<button class="popt c${j}" data-p="${j}"><i>${'ABCD'[j]}</i><span>${esc(t)}</span></button>`).join('');
+    $('psent').hidden=true;
+    const end=Date.now()+(+m.left||0),dur=(+m.dur||20)*1000;
+    const tick=()=>{const l=end-Date.now();$('ptimer').style.width=Math.max(0,l/dur*100)+'%'};tick();
+    me.timer=setInterval(tick,200);
+  }else if(m.t==='rev'){
+    pShow('pres');
+    $('presh').textContent=m.right?'Richtig!':(m.answered?'Leider falsch':'Zu spät!');
+    $('presh').className='big '+(m.right?'ok':'no');
+    $('prest').textContent=m.right?`+${m.pts} Punkte`:'Richtig war: '+String(m.text);
+    $('presx').textContent=String(m.exp||'');
+    $('prank').textContent=`${m.rank} von ${m.of}`;$('ptotal').textContent=m.total;$('pscore').textContent=m.total;
+  }else if(m.t==='end'){
+    pShow('pend');
+    const b=(Array.isArray(m.board)?m.board:[]).map(p=>({name:String(p.name),score:+p.score||0}));
+    const mine=b.findIndex(p=>p.name===me.name);
+    $('pendme').textContent=mine>=0?`Du bist auf Platz ${b.filter(p=>p.score>b[mine].score).length+1} mit ${b[mine].score} Punkten.`:'';
+    $('pboard').innerHTML=boardHTML(b,me.name);
+  }
+}
+function playerAnswer(j){
+  if(!me||!me.conn||!me.conn.open)return;
+  if(me.answered===me.qi)return;me.answered=me.qi;
+  me.conn.send({t:'ans',i:me.qi,c:j});
+  document.querySelectorAll('.popt').forEach((b,k)=>{b.disabled=true;if(k!==j)b.classList.add('dim')});
+  $('psent').hidden=false;
+}
+
+/* ---------- Ereignisse ---------- */
+document.addEventListener('click',e=>{
+  const m=e.target.closest('[data-mode]');if(m)return start(m.dataset.mode);
+  const c=e.target.closest('[data-cat]');if(c)return start('cat',c.dataset.cat);
+  const o=e.target.closest('.opt');if(o)return answer(+o.dataset.o);
+  const p=e.target.closest('.popt');if(p)return playerAnswer(+p.dataset.p);
+});
+$('next').onclick=next;
+$('home').onclick=()=>{if(me){location.href=location.href.split(/[?#]/)[0];return}home()};
+$('back').onclick=home;
+$('again').onclick=()=>start(run.mode,run.cat);
+$('reset').onclick=()=>{const b=$('reset');if(b.dataset.sure){solved.clear();save();delete b.dataset.sure;b.textContent='Fortschritt zurücksetzen';home()}else{b.dataset.sure=1;b.textContent='Wirklich alles zurücksetzen? Nochmal klicken'}};
+$('mphost').onclick=hostCreate;
+$('hstart').onclick=hostBegin;
+$('hcancel').onclick=home;$('hhome').onclick=home;
+$('hreveal').onclick=reveal;$('hnext').onclick=nextQ;
+$('hagain').onclick=()=>{host.phase='lobby';$('hend').hidden=true;$('hlobby').hidden=false;broadcast({t:'lobby'});renderLobby()};
+$('pgo').onclick=playerJoin;
+$('pname').addEventListener('keydown',e=>{if(e.key==='Enter')playerJoin()});
+document.addEventListener('keydown',e=>{
+  if($('game').hidden||e.target.tagName=='INPUT')return;
+  if(/^[1-4]$/.test(e.key)){const b=document.querySelectorAll('.opt')[+e.key-1];if(b&&!b.disabled)b.click()}
+  else if(e.key=='Enter'&&!$('next').hidden&&document.activeElement!==$('next')){e.preventDefault();next()}
+});
+addEventListener('beforeunload',e=>{if(host&&host.phase!=='lobby'&&host.phase!=='end'){e.preventDefault();e.returnValue=''}});
+
+$('mpcat').innerHTML='<option value="all">Alle Themen</option>'+Object.entries(CATS).map(([k,n])=>`<option value="${k}">${n}</option>`).join('');
+const code=(new URLSearchParams(location.search).get('spiel')||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,8);
+if(code)playerInit(code);else home();
+}
+</script>
+</body>
+</html>
